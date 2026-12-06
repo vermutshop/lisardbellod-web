@@ -1,14 +1,14 @@
 {
   "meta": {
     "generatedBy": "scripts/fetch-youtube.mjs",
-    "lastUpdated": "2026-12-05T13:59:33.859Z",
+    "lastUpdated": "2026-12-06T14:11:02.121Z",
     "regenerationWindowDays": 1
   },
   "metrics": {
     "totalAudience": 12728,
-    "totalVideos": 190,
+    "totalVideos": 172,
     "hoursWatchedThisYear": 72664,
-    "viewsLast365Days": 1589719
+    "viewsLast365Days": 1594401
   },
   "socials": {
     "instagramFollowers": 229,
@@ -22,7 +22,7 @@
       "description": "Pruebas de coches eléctricos, rutas, carga y tecnología en el día a día.",
       "category": "Principal",
       "subscribers": 7430,
-      "views": 3179894,
+      "views": 3184401,
       "uploadsPlaylistId": "UUUaJJERaZmu5_lfJPxT4X8A",
       "latestVideos": [
         {
@@ -35,7 +35,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 1474,
+          "views": 1493,
           "durationMinutes": 14.683333333333334
         },
         {
@@ -48,7 +48,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 27094,
+          "views": 28007,
           "durationMinutes": 16.1
         },
         {
@@ -61,7 +61,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 4913,
+          "views": 4944,
           "durationMinutes": 20.883333333333333
         }
       ]
@@ -73,7 +73,7 @@
       "description": "Negocios, ideas y lo que voy aprendiendo al poner en marcha mis proyectos.",
       "category": "Emprendimiento",
       "subscribers": 194,
-      "views": 29311,
+      "views": 29325,
       "uploadsPlaylistId": "UUuHu9H9TimiFbUbtoi-EDCg",
       "latestVideos": [
         {
@@ -99,7 +99,7 @@
           "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
           "channelName": "Lisard World",
           "category": "Emprendimiento",
-          "views": 10714,
+          "views": 10726,
           "durationMinutes": 21.85
         },
         {
@@ -180,7 +180,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1474,
+      "views": 1493,
       "durationMinutes": 14.683333333333334
     },
     {
@@ -193,7 +193,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 27094,
+      "views": 28007,
       "durationMinutes": 16.1
     },
     {
@@ -206,7 +206,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4913,
+      "views": 4944,
       "durationMinutes": 20.883333333333333
     },
     {
@@ -219,7 +219,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9152,
+      "views": 9156,
       "durationMinutes": 17.533333333333335
     },
     {
@@ -232,7 +232,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8077,
+      "views": 8086,
       "durationMinutes": 17.9
     },
     {
@@ -258,7 +258,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14956,
+      "views": 15023,
       "durationMinutes": 20.95
     },
     {
@@ -271,7 +271,7 @@
       "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
       "channelName": "Lisard World",
       "category": "Emprendimiento",
-      "views": 10714,
+      "views": 10726,
       "durationMinutes": 21.85
     },
     {
@@ -284,7 +284,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6611,
+      "views": 6616,
       "durationMinutes": 21.45
     },
     {
@@ -297,7 +297,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11683,
+      "views": 11765,
       "durationMinutes": 18.65
     },
     {
@@ -310,7 +310,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 28441,
+      "views": 28597,
       "durationMinutes": 19.383333333333333
     },
     {
@@ -323,7 +323,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 33028,
+      "views": 33288,
       "durationMinutes": 32
     },
     {
@@ -336,7 +336,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 39207,
+      "views": 39306,
       "durationMinutes": 37.1
     },
     {
@@ -349,7 +349,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 32242,
+      "views": 32292,
       "durationMinutes": 39.21666666666667
     },
     {
@@ -375,7 +375,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19432,
+      "views": 19451,
       "durationMinutes": 15.716666666666667
     },
     {
@@ -388,7 +388,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 29883,
+      "views": 29922,
       "durationMinutes": 25.85
     },
     {
@@ -401,7 +401,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5695,
+      "views": 5709,
       "durationMinutes": 5.366666666666666
     },
     {
@@ -414,7 +414,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7732,
+      "views": 7734,
       "durationMinutes": 32.88333333333333
     },
     {
@@ -453,7 +453,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 21404,
+      "views": 21440,
       "durationMinutes": 25.466666666666665
     },
     {
@@ -479,7 +479,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 12403,
+      "views": 12437,
       "durationMinutes": 26.15
     },
     {
@@ -505,7 +505,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 27334,
+      "views": 27359,
       "durationMinutes": 22.583333333333332
     },
     {
@@ -531,7 +531,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7003,
+      "views": 7009,
       "durationMinutes": 21.266666666666666
     },
     {
@@ -544,7 +544,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5090,
+      "views": 5091,
       "durationMinutes": 7.8
     },
     {
@@ -583,7 +583,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2974,
+      "views": 2976,
       "durationMinutes": 7
     },
     {
@@ -596,7 +596,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13341,
+      "views": 13346,
       "durationMinutes": 15.35
     },
     {
@@ -622,7 +622,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5928,
+      "views": 5935,
       "durationMinutes": 5.65
     },
     {
@@ -635,7 +635,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5915,
+      "views": 5918,
       "durationMinutes": 5.983333333333333
     },
     {
@@ -648,7 +648,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4069,
+      "views": 4081,
       "durationMinutes": 6.3
     },
     {
@@ -687,7 +687,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1049,
+      "views": 1050,
       "durationMinutes": 36.05
     },
     {
@@ -713,7 +713,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11187,
+      "views": 11203,
       "durationMinutes": 22.466666666666665
     },
     {
@@ -726,7 +726,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8133,
+      "views": 8142,
       "durationMinutes": 22.066666666666666
     },
     {
@@ -739,7 +739,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14195,
+      "views": 14217,
       "durationMinutes": 23
     },
     {
@@ -752,7 +752,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11394,
+      "views": 11401,
       "durationMinutes": 15.05
     },
     {
@@ -765,7 +765,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8317,
+      "views": 8318,
       "durationMinutes": 35.5
     },
     {
@@ -778,7 +778,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 45446,
+      "views": 45460,
       "durationMinutes": 13.016666666666667
     },
     {
@@ -791,7 +791,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 41421,
+      "views": 41434,
       "durationMinutes": 13.116666666666667
     },
     {
@@ -804,7 +804,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13643,
+      "views": 13661,
       "durationMinutes": 22.516666666666666
     },
     {
@@ -817,7 +817,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3404,
+      "views": 3407,
       "durationMinutes": 11.533333333333333
     },
     {
@@ -830,7 +830,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1822,
+      "views": 1823,
       "durationMinutes": 14.183333333333334
     },
     {
@@ -843,7 +843,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 37351,
+      "views": 37434,
       "durationMinutes": 22.65
     },
     {
@@ -856,7 +856,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11229,
+      "views": 11285,
       "durationMinutes": 18.15
     },
     {
@@ -895,7 +895,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7238,
+      "views": 7259,
       "durationMinutes": 16.25
     },
     {
@@ -908,7 +908,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7996,
+      "views": 8000,
       "durationMinutes": 22.883333333333333
     },
     {
@@ -934,7 +934,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 20263,
+      "views": 20312,
       "durationMinutes": 15.616666666666667
     },
     {
@@ -947,7 +947,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2958,
+      "views": 2964,
       "durationMinutes": 23.116666666666667
     },
     {
@@ -960,7 +960,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3068,
+      "views": 3069,
       "durationMinutes": 14.133333333333333
     },
     {
@@ -973,7 +973,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14150,
+      "views": 14160,
       "durationMinutes": 13.766666666666667
     },
     {
@@ -986,7 +986,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19926,
+      "views": 19951,
       "durationMinutes": 28.333333333333332
     },
     {
@@ -999,7 +999,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7391,
+      "views": 7397,
       "durationMinutes": 15.7
     },
     {
@@ -1012,7 +1012,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6023,
+      "views": 6035,
       "durationMinutes": 5.583333333333333
     },
     {
@@ -1025,7 +1025,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5432,
+      "views": 5442,
       "durationMinutes": 19
     },
     {
@@ -1038,7 +1038,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4544,
+      "views": 4548,
       "durationMinutes": 18.416666666666668
     },
     {
@@ -1051,7 +1051,7 @@
       "channelId": "UCPX8H24n-SzE4TKFbG3B2-g",
       "channelName": "Valls al mon",
       "category": "Catalan",
-      "views": 319,
+      "views": 320,
       "durationMinutes": 18.183333333333334
     },
     {
@@ -1077,7 +1077,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16057,
+      "views": 16086,
       "durationMinutes": 33.88333333333333
     },
     {
@@ -1090,7 +1090,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19067,
+      "views": 19082,
       "durationMinutes": 46.21666666666667
     },
     {
@@ -1116,7 +1116,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 33323,
+      "views": 33363,
       "durationMinutes": 21.233333333333334
     },
     {
@@ -1129,7 +1129,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2772,
+      "views": 2777,
       "durationMinutes": 8.25
     },
     {
@@ -1168,7 +1168,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14266,
+      "views": 14279,
       "durationMinutes": 13.033333333333333
     },
     {
@@ -1181,7 +1181,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 27493,
+      "views": 27520,
       "durationMinutes": 26.2
     },
     {
@@ -1194,7 +1194,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9218,
+      "views": 9224,
       "durationMinutes": 24.916666666666668
     },
     {
@@ -1211,97 +1211,6 @@
       "durationMinutes": 16.45
     },
     {
-      "id": "L3eyy52K4bQ",
-      "title": "La charla sin filtros que NO esperabas: el cura eléctrico, el Dacia Spring y el Leapmotor B10",
-      "description": "🎧 Podcast en Spotify: https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\nGrupo Telegram LEAPMOTOR:  https://t.me/LEAPMOTORB10CLUB\n\nCanta la teva fe ( Grupo de Victor ): https://open.spotify.com/intl-es/artist/6NZRK7kBoqbHkozqAPgyi1 \n\nHoy os traigo una charla absolutamente diferente, inesperada y muy especial: me siento con el nuevo cura de Valls, que además es fan del canal y conduce desde hace tiempo un coche eléctrico Dacia Spring.\n\nHablamos de movilidad eléctrica, del día a día real con un coche pequeño y con poca batería, de cómo organiza sus cargas, qué retos tiene, cómo lo compagina con su trabajo… y también del futuro eléctrico dentro de la Iglesia.\n\nAdemás, el padre nos cuenta su experiencia personal, su visión sobre la sostenibilidad, el ahorro y el papel de la Iglesia en los próximos años:\n\n¿Debería la Iglesia apostar más por los coches eléctricos?\n¿Cómo se organiza un párroco para cargar un Dacia Spring sin infraestructura propia?\n¿Qué piensa del futuro del coche eléctrico en zonas rurales?\n¿Puede una parroquia tener cargadores o placas solares?\n\nY ojo, porque aquí viene lo mejor: se compra coche nuevo.\n\nLo acompañaré a recoger su próximo eléctrico: el Leapmotor B10, \nuno de los coches que más está dando que hablar en 2025. Hablamos de por qué lo ha elegido, qué busca, qué necesita y cómo encaja este coche en su día a día.\n\nTambién descubrimos su grupo de música para evangelizar, cómo aprovecha la movilidad eléctrica para desplazarse a conciertos, parroquias y actividades, y cómo ve él el futuro tanto de la música como de los coches eléctricos en España.\n\nUn vídeo lleno de curiosidad, respeto, energía y una visión distinta del coche eléctrico que nunca habíamos visto en el canal.\n\n📌 TEMAS QUE TRATAMOS EN EL VÍDEO\n✔️ Dacia Spring: consumos, autonomía real y limitaciones\n✔️ Cómo es vivir con un coche eléctrico con poca batería\n✔️ Dónde carga, qué trucos usa y cómo se organiza\n✔️ La movilidad eléctrica dentro de la Iglesia\n✔️ Placas solares, cargadores y futuro sostenible\n✔️ Leapmotor B10 por qué será su nuevo coche\n✔️ Grupo de música para evangelizar\n✔️ Mi compromiso de acompañarlo cuando estrene el coche\n✔️ Reflexión sobre el futuro de los coches eléctricos en España\n✔️ Cómo ve la Iglesia la transición energética\n\n📌 ENLACES IMPORTANTES\n\n👉 Newsletter: https://news.lisard.es\n👉 Canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calculadora ahorro eléctrico: https://calculadora.lisard.es\n\n🔌 Accesorios para tu coche: https://s.click.aliexpress.com/e/_omA5TVr\n📱 Soporte de móvil: https://amzn.to/3WyelXg\n🎥 Mi cámara: https://amzn.to/3WyelXg\n🎤 Mi micro: https://amzn.to/4oitrMB\n🔧 ATOTO CarWave CB6: https://amzn.to/47nyXb1\n\n🚗 Descuento TESLA – TLYARD (25% DTO con código LISARD):\nhttps://tidd.ly/3H4qora\n\n🎧 Podcast en Spotify: https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n0:00 Inicio\n0:20 Presentación de Víctor\n06:19 Fui a Dacia\n13:35 ¿Puedes cargar en la Iglesia? \n19:30 Me encanta el Eléctrico \n28:50 Pedir el coche a mi padre\n37:00 Color Berenjena \n47:00 Toco en un grupo de la Iglesia - Spotify\n50:52 Juego al Call of Dutty\n1:02:35 ¿Qué seguro para coche eléctrico?\n1:16:59 ¿Un cura con un Tesla?\n1:24:00 Conocí a Lisard\n1:27:20 ¿Hacemos una Paella Eléctrica?\n\n#CocheEléctrico #DaciaSpring #LeapmotorB10 #LeapmotorC10 #MovilidadEléctrica #CuraEléctrico #Iglesia #Sostenibilidad #Entrevista #ConsumoReal #EV2025 #CochesEléctricos #Charla #Valls #LisardBellod",
-      "publishedAt": "2025-11-25T16:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/L3eyy52K4bQ/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=L3eyy52K4bQ",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 4086,
-      "durationMinutes": 90.75
-    },
-    {
-      "id": "xVxbh4qQ5xs",
-      "title": "24 TRUCOS del KIA EV3 que tienes que conocer (algunos están MUY escondidos)",
-      "description": "En este vídeo te enseño 24 trucos ocultos del Kia EV3 que nadie te ha contado nunca.\nSi tienes un Kia EV3 Air, Earth o Kia EV3 GT-Line, aquí vas a descubrir funciones secretas, ajustes escondidos y configuraciones que harán tu día a día más fácil.\n\nDesde abrir el coche con un dedo hasta activar cámaras en marcha, usar el modo nieve para barro, programar la climatización, sonidos relajantes, trucos de carga, ajustes de pantalla y mucho más.\n\n🚗 TRUCOS, AJUSTES Y FUNCIONES DEL KIA EV3 \n\nEn este vídeo encontrarás:\n- trucos Kia EV3\n- funciones ocultas Kia EV3\n- ajustes recomendados Kia EV3\n- configuraciones que no te explican en el concesionario\n- pantalla e infoentretenimiento Kia EV3\n- cómo desactivar avisos de velocidad\n- bajar ventanas con el mando\n- abrir solo el maletero sin abrir el coche\n- desbloquear el cable de carga cuando está atascado\n- frunk Kia EV3 (espacio extra)\n- activar cámara durante la marcha\n- GPS en la pantalla del conductor\n- apagar la consola con la rueda de volumen\n- sonidos relajantes (lluvia, bosque, mar)\n- programación del clima desde Kia Connect\n- modo nieve para tracción en barro\n- limpieza automática de discos de freno\n- atajos del reloj para cambiar la hora\n- modo lava coches\n- truco de climatización rápida\n- avisos, luces y sensores\n- tips para conducción eléctrica en lluvia y frío\n- Todo explicado de forma práctica, rápida y con ejemplos reales.\n\n📩 MIS ENLACES IMPORTANTES\n👉 Newsletter: https://news.lisard.es\n👉 Canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calculadora de ahorro coche eléctrico: https://calculadora.lisard.es\n🎧 Mi podcast de charlas en Spotify:\n\nhttps://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n🔧 ACCESORIOS QUE USO EN MI KIA EV3\n\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nATOTO: https://amzn.to/47nyXb1\nMi Cámara: https://amzn.to/3WyelXg\nMi Micro: https://amzn.to/4oitrMB\n🎧 Mi podcast en Spotify:\n\nhttps://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n⚡ Si tienes un Tesla → 25% DTO con código LISARD\nhttps://tidd.ly/3H4qora\n\n⚡ Los 24 trucos de tu Kia EV3 que nadie te ha contado\n0:00 Inicio\n0:42 Abrir y cerrar el coche con un solo dedo.\n01:54 Acceso rápido solo al maletero.\n02:44 Botón del USB para elegir carga o datos.\n03:15 Atenuar la luz de cortesía.\n03:50 Bajar o subir las ventanas desde el mando (ideal en verano).\n05:04 Encontrar el coche en un parking.\n06:55 Mover apps en la pantalla central.\n07:40 Espacio extra en el frunk.\n08:30 Liberar el cable de carga con el sistema de emergencia.\n09:35 Sacar el cargador con el coche apagado tocando la maneta del acompañante.\n12:07 Modo lava coches.\n13:27 Botón rápido de climatización.\n14:07 Modos ocultos del cuentakilómetros.\n14:44 GPS en la pantalla de la velocidad.\n15:22 Recoger retrovisores automáticamente.\n16:08 Activar la cámara durante la marcha.\n17:00 Parasol extensible lateral.\n17:44 Quitar avisos de velocidad.\n18:39 Apagar toda la consola con la rueda del volumen.\n19:27 Modo relajante con sonidos de naturaleza.\n20:32 Programar desde la app el climatizador a una hora concreta.\n21:40 Modo nieve (también para barro).\n22:25 Modo de limpieza de discos de freno.\n23:16 🕒 Cambiar la hora fácilmente \n\n❤️ QUIERES MÁS TRUCOS?\nSi conoces algún truco más del Kia EV3, déjalo en comentarios 👇\nSi esta lista crece, hago segunda parte.\nY si te ha ayudado este vídeo, suscríbete, que vienen cosas muy potentes del mundo eléctrico.\n\n#KiaEV3\n#KiaEV3Air\n#KiaEV3GTLine\n#KiaEV3Tips\n#KiaEV3Trucos\n#TrucosKiaEV3\n#KiaElectric\n#CocheElectrico\n#CochesElectricos\n#EVTips\n#EVSpain\n#KiaConnect\n#VehiculosElectricos\n#CocheNuevo2025\n#KiaEV\n#LisardBellod\n#TuKiaEV3\n#Electricos2025\n#ReviewKiaEV3\n#ModoNieveKia",
-      "publishedAt": "2025-11-20T07:00:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/xVxbh4qQ5xs/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xVxbh4qQ5xs",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 16667,
-      "durationMinutes": 24.2
-    },
-    {
-      "id": "kb_VRY-p4TU",
-      "title": "Cupra Tavascan First Edition – El SUV eléctrico más bestia del VW Group - Precio, carga y más!",
-      "description": "Hoy te traigo la prueba del Cupra Tavascan First Edition, el que posiblemente sea el mejor coche eléctrico del Grupo Volkswagen ahora mismo. Un SUV coupé 100% eléctrico, con la plataforma MEB, más de 280 CV, diseño radical, interior premium y una experiencia futurista que te hace sentir como si condujeras una nave espacial.\n\nEl Tavascan comparte base con el Skoda Elroq, pero Cupra lo lleva a otro nivel:\n\n✨ Acabados de lujo, materiales top\n💡 Iluminación LED e interior ambiente espectacular\n📱 Pantallas gigantes y sistema multimedia de última generación\n🔌 Carga rápida, gestión inteligente y batería grande para buena autonomía\n⚡ Prestaciones muy serias para un SUV eléctrico del segmento\n🧩 Y un diseño Cupra tan rompedor que casi parece un concept car\n\nEn este vídeo vas a ver:\n\n🚗 Review completa del interior y exterior\n⚡ Prueba dinámica del Tavascan en carretera\n🔋 Autonomía estimada, modos de conducción y sensaciones reales\n🔌 Cómo carga, tiempos de carga rápida DC, carga en AC, eficiencia…\n💺 Comparación indirecta con Skoda, Audi, VW y por qué Cupra lo ha hecho mejor\n🤯 Por qué creo que este Tavascan puede ser el Cupra más espectacular hasta la fecha\n\nSi buscas un coche eléctrico con diseño, potencia, calidad y un toque “premium deportivo”… este Tavascan First Edition lo tiene todo.\n\nMIS ENLACES IMPORTANTES (apóyame usando estos 💙)\n🔗 Accesorios para el Coche: https://s.click.aliexpress.com/e/_omA5TVr\n🔗 Soporte de móvil: https://amzn.to/3WyelXg\n🔗 ATOTO CarWave CB6: https://amzn.to/47nyXb1\n🔗 Mi Cámara: https://amzn.to/3WyelXg\n🔗 Mi Micro: https://amzn.to/4oitrMB\n\n📩 Mi newsletter → https://news.lisard.es\n📲 Mi canal de WhatsApp → https://tinyurl.com/LisardYT\n🧮 Mi calculadora de costes eléctrico vs gasolina → https://calculadora.lisard.es\n\nSI TIENES UN TESLA (DESCUENTO EXCLUSIVO)\nChuches con DTO en TLYARD\nCódigo: LISARD (25% de descuento)\nhttps://tidd.ly/3H4qora\n\n0:00 Inicio\n01:15 Primera Impresión \n02:12 Preparando el coche\n04:00 Arrancamos \n07:12 La base del coche\n09:50 Me adelanta un Porsche\n11:50 El Asiento\n14:00 ¿El Primer coche?\n15:00 Información en Pantalla delantera\n16:25 Exterior\n18:42 Interior\n19:50 ¿Fraletero o no?\n25:29 Asientos de Atrás\n27:54 Maletero\n29:40 Marcha Atrás\n30:25 Modos de conducción \n31:00 Como cargamos el Cupra \n36:00 Precio del Cupra Tavascan \n44:00 Conclusión del Coche\n\n#CupraTavascan #TavascanFirstEdition #CupraEV #Cupra2025 #SUVEléctrico #GrupoVolkswagen #VWGroupEV #CochesEléctricos #ReviewCocheEléctrico #CargaRápida #AutonomíaEV #LisardBellod",
-      "publishedAt": "2025-11-18T15:01:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/kb_VRY-p4TU/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=kb_VRY-p4TU",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 5321,
-      "durationMinutes": 53.11666666666667
-    },
-    {
-      "id": "16ayHWPIYp4",
-      "title": "SKODA ELROQ Soft 60 ⚡ ¿El mejor eléctrico del grupo Volkswagen?",
-      "description": "Hoy probamos el Skoda Elroq Soft 60, el nuevo SUV 100 % eléctrico del grupo Volkswagen que llega para competir directamente con el VW ID.4, el Cupra Born y el Audi Q4 e-tron, pero con un precio mucho más razonable.\n\nEste Skoda Elroq Soft 60 no es el tope de gama, pero ofrece una calidad de construcción sobresaliente, materiales de primer nivel y un confort de marcha espectacular.\n\nSu batería es de 60 kWh netos (≈ 63 kWh brutos) y ofrece una autonomía oficial de unos 410 km WLTP, con consumos muy equilibrados en autopista y ciudad.\n\nEn cuanto a potencia, entrega 204 CV (150 kW) y tracción trasera, con una respuesta muy lineal y suave, ideal para el día a día. La carga rápida alcanza hasta 135 kW, lo que permite pasar del 10 % al 80 % en unos 30 minutos.\n\n💰 Precio y financiación\nEl precio del Skoda Elroq Soft 60 parte desde unos X €, dependiendo del acabado y los opcionales, pero con las ayudas del Plan MOVES III puedes bajarlo hasta unos X € reales.\n\n👉 Y el precio con financiación… lo verás en el vídeo 😉\nUn SUV eléctrico práctico, equilibrado y con toda la tecnología del grupo VW, pero con el sello Skoda: robustez, espacio y lógica.\nSi buscas un eléctrico de calidad sin pagar el sobreprecio de un premium, este puede ser el tuyo.\n\n👉 Suscríbete a mi newsletter para más contenido sobre coches eléctricos:\n📩 news.lisard.es\n📱 Únete a mi canal de WhatsApp para enterarte antes que nadie:\n👉 https://tinyurl.com/LisardYT\n⚙️ Calcula el coste real de tu coche eléctrico:\n🧮 calculadora.lisard.es\n\n🔗 Enlaces de referidos y accesorios\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nATOTO: https://amzn.to/47nyXb1\nMi cámara: https://amzn.to/3WyelXg\nMi micro: https://amzn.to/4oitrMB\n\n0:00 Inicio\n0:48 Ya tengo las llaves\n01:17 Primera sensación \n02:40 Huele a VW\n05:45 Todos los ADAS\n10:00 Modo SPORT\n19:00 Dos Tipos de Baterías\n22:30 Exterior del ELROQ\n25:20 Fraletero\n26:15 Interior\n33:03 Parte Trasera\n35:40 Maletero\n38:45 Suspensión\n39:25 Navegador\n42:32 La carga\n46:39 Precio \n\n\n🎧 Escucha mi podcast en Spotify: https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F",
-      "publishedAt": "2025-11-13T07:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/16ayHWPIYp4/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=16ayHWPIYp4",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 8776,
-      "durationMinutes": 50.35
-    },
-    {
-      "id": "nQCdGnFmVAM",
-      "title": "Así es el sistema de infoentretenimiento del Kia EV3 y EV4 🔥 Todos los menús multimedia  y funciones",
-      "description": "ATOTO CarWave CB6 (Android Auto y más): https://amzn.to/47nyXb1\n\nEn este vídeo te enseño todo el sistema de infoentretenimiento del Kia EV3 y EV4, con un repaso completo a todas las funciones, menús y configuraciones que puedes hacer desde la pantalla principal del coche.\nVerás cómo se configura la carga del vehículo eléctrico, cómo ajustar el brillo y los colores del sistema, cambiar el tema de pantalla (día/noche), personalizar la iluminación ambiental, crear perfiles de usuario, conectar el móvil por Bluetooth, Android Auto o Apple CarPlay, y cómo utilizar el navegador integrado de Kia Connect.\n\nTambién repasamos los ajustes de carga inteligente, cómo programar la hora de carga, los modos de conducción, el modo ECO, la gestión del consumo, las preferencias de climatización, el control del sonido, la respuesta táctil de pantalla, y todas las opciones de seguridad y asistencia a la conducción (ADAS) que puedes activar o personalizar desde el menú.\nSi tienes un Kia EV3 o EV4, o estás pensando en comprar uno, este vídeo te servirá para conocer cada detalle del sistema multimedia de Kia, aprender a configurarlo paso a paso y aprovechar todas sus posibilidades.\n\n👉 Suscríbete a mi newsletter: news.lisard.es\n👉 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calcula tu ahorro con un coche eléctrico: calculadora.lisard.es\n\n🧩 Accesorios que uso y recomiendo:\nAccesorios para el Coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nATOTO CarWave CB6 (Android Auto y más): https://amzn.to/47nyXb1\nMi Cámara: https://amzn.to/3WyelXg\nMi Micro: https://amzn.to/4oitrMB\n\n🎧 Escucha el podcast en Spotify → https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n0:00 Inicio \n0:50 Encendemos el coche\n1:14 Primera Pantalla \n2:15 Mover botones de la pantalla \n3:00 Botón Configuración Coche Eléctrico\n6:10 Calentar el coche previamente\n12:25 I-Pedal\n14:00 Proyección del teléfono Carplay\n15:15 Notas de Voz\n16:25 El tiempo\n17:20 Deportes y equipos de futbol \n18:00 Aparcacoches\n20:35 Acceso directo\n21:25 Climatización Acceso directo \n22:00 Ajustes Internos del coche \n32:09 Ajustes internos generales \n34:30 Botones apticos \n35:40 Conclusión ¿La mejor pantalla de coche?  \n \n\n\n#KiaEV3 #KiaEV4 #Infoentretenimiento #CocheEléctrico #KiaConnect #Electromovilidad #LisardBellod #TuPlanZeta #KiaEV #KiaEV3GTLine #KiaEV4GTLine",
-      "publishedAt": "2025-11-11T08:45:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/nQCdGnFmVAM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nQCdGnFmVAM",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 5930,
-      "durationMinutes": 37.083333333333336
-    },
-    {
-      "id": "N7jkLBIGlaM",
-      "title": "No todo es perfecto… mi conclusión y el precio real del Jaecoo 5 EV 🇨🇳⚡ ( Interior & Exterior )",
-      "description": "PRECIO, CARGA REAL, INTERIOR, EXTERIOR, etc...\n\nEn este vídeo analizamos a fondo el Jaecoo 5 EV, un SUV eléctrico con alma premium que está dando mucho que hablar. Prueba de Carga REAL! \n\nTe enseño su exterior, interior, materiales, equipamiento y el precio real en concesionario.\n\nAdemás, te cuento mi opinión personal después de probarlo y compararlo con rivales como el Range Rover Evoque, con el que comparte ADN, ya que la empresa detrás de Jaecoo compró Range Rover.\n\nEl resultado: un coche con presencia, tecnología y calidad sorprendente… pero no todo es perfecto, y te explico por qué.\n\n👉 Suscríbete a mi newsletter para recibir contenido exclusivo: news.lisard.es\n👉 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calcula si te sale a cuenta pasarte a un coche eléctrico: calculadora.lisard.es\n\n⚡ Enlaces de interés\nAccesorios para el Coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nATOTO: https://amzn.to/47nyXb1\nMi Cámara: https://amzn.to/3WyelXg\nMi Micro: https://amzn.to/4oitrMB\n\n🎧 Escucha también mi podcast en Spotify: https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n📍 Temas del vídeo\n00:00 Introducción\n00:35 Pantalla Marcha Atras\n03:20 Interior y acabados\n06:10 Pantalla central y tecnología\n09:00 Parecidos a MG S5 EV\n11:20 Techo Panoramico\n13:20 Consumo AUTOVIA\n17:14 Interior Jaecoo 5 EV\n24:20 Karaoke Jaecoo 5 EV\n28:00 Carga Rapida\n32:00 No puedo sacar la mangera \n34:12 Precio Jaecoo 5 EV\n39:34 Conclusion final\n\n#Jaecoo5EV #CocheElectrico #SUVElectrico #RangeRoverEvoque #JaecooEspaña #CochesElectricos2025 #LisardBellod #ReviewCoche",
-      "publishedAt": "2025-11-09T09:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/N7jkLBIGlaM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=N7jkLBIGlaM",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 5975,
-      "durationMinutes": 42.666666666666664
-    },
-    {
-      "id": "BXoBGokJ4Mw",
-      "title": "417 € por una revisión 😡 La historia que enfadará a todos los dueños de KIA eléctricos",
-      "description": "En este vídeo me siento con Antoni, propietario de un KIA EV6, para hablar sin filtros sobre su experiencia real con los coches eléctricos de KIA.\n\nDurante más de una hora y media repasamos todo: desde la compra, los problemas con los talleres oficiales, hasta la factura de 417 € por la primera revisión 😡.\n\nYo también cuento mi experiencia con el KIA EV3, y comparamos ambos modelos para entender qué está pasando con el servicio postventa de KIA y si realmente merece la pena comprar un coche eléctrico hoy.\n\nTambién le puede pasar a tu KIA EV4 o EV9\n\n⚡ Una charla honesta, directa y con experiencias reales — sin guion, sin publicidad y con la verdad sobre la mesa.\n\n📩 Suscríbete a mi newsletter: https://news.lisard.es\n💬 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n🧮 Calcula tu ahorro real con mi calculadora eléctrica: https://calculadora.lisard.es\n\n🔗 Accesorios y herramientas que uso\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nATOTO CarWave CB6: https://amzn.to/47nyXb1\nMi cámara: https://amzn.to/3WyelXg\nMi micro: https://amzn.to/4oitrMB\n\n🎧 Escucha mi podcast en Spotify:\nhttps://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n0:00 Inicio \n0:05 Presentación\n0:53 Busco en Carwow el EV6\n3:20 8 meses de espera\n17:00 la entrega\n29:00 Manual - Mantenimiento \n38:00 Cuando recojo el coche \n49:00 Usureros\n52:00 La Receta de KIA\n53:00 xxx€ por una hora\n1:00:00 Casi no miro videos \n1:13:00 Que cobran por un Mantenimiento \n1:23:15 La entrega se retrasa siempre\n1:24:00 1000€ de Ruedas\n1:29:30 Busco Propietarios de EV\n1:30:00 Tu coche es el mejor! \n\n\n#KiaEV6 #KiaEV3 #CocheEléctrico #CochesEléctricos #ExperienciaReal #RevisiónKia #MantenimientoKia #LisardBellod #TuPlanZeta",
-      "publishedAt": "2025-11-06T07:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/BXoBGokJ4Mw/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BXoBGokJ4Mw",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 9882,
-      "durationMinutes": 90.98333333333333
-    },
-    {
       "id": "8lDviByiGEs",
       "title": "Probamos el Jaecoo 5 EV ⚡ La sorpresa china con una pantalla brutal y muy pet friendly 🐶",
       "description": "Hoy probamos el Jaecoo 5 EV, un SUV eléctrico que sorprende por su diseño, su pantalla central brutal y un acabado que recuerda muchísimo al Range Rover Evoque.\n\nY no es casualidad 👀 —la misma empresa que compró Range Rover está detrás de Jaecoo, y se nota en cada detalle.\n\nSi te gusta el Evoque, este coche te va a encantar.\nDurante el test te enseño cómo se comporta al volante, todos los extras y asistentes ADAS, y lo cómodo que resulta para viajar con mascotas 🐾 \n\n👉 Suscríbete a mi newsletter: news.lisard.es\n👉 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calcula si te sale a cuenta pasarte a un coche eléctrico: calculadora.lisard.es\n\n⚡ Mis Referidos\n\nAccesorios para el Coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte de móvil: https://amzn.to/3WyelXg\nCARLINK YT - ATOTO: https://amzn.to/47nyXb1\nMi Cámara: https://amzn.to/3WyelXg\nMi Micro: https://amzn.to/4oitrMB\n\n🎧 Escucha también mi podcast en Spotify: https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n0:00 Inicio\n01:08 Cogemos las llaves\n01:59 Subimos al coche\n03:09 Los Modos de conducción \n05:02 Modo SPORT\n09:00 Como es la conducción \n14:20 Autovía\n19:00 Control adaptativo\n23:22 Fin Primera Parte",
@@ -1311,125 +1220,8 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5476,
+      "views": 5483,
       "durationMinutes": 23.45
-    },
-    {
-      "id": "MYuZbj6R03E",
-      "title": "ATOTO CarWave CB6 🔥 Convierte tu coche en un Android con YouTube, Netflix y más | CarPlay sin cables",
-      "description": "Hoy probamos la ATOTO CarWave CB6, una AI Box brutal que convierte cualquier coche con CarPlay por cable en un auténtico sistema Android sin cables.\n\nSolo necesitas eso —que tu coche tenga CarPlay con cable— y listo: la conectas al puerto USB y tienes Android Auto y CarPlay inalámbricos sin complicaciones.\n\nPero lo mejor es que no se limita a eso.\nDentro lleva Android 13, así que puedes instalar cualquier app que tengas en tu móvil:\n\n📺 YouTube (ideal para ver mi canal 😜)\n🎬 Netflix, Prime Video, Disney+\n🎵 Spotify, Plex, Twitch, TikTok, Waze, Google Maps, etc.\n\nY si te gusta trastear, puedes instalar APKs manualmente, como si fuera una tablet o un mini móvil Android.\n\nAdemás, el rendimiento es increíble gracias a su procesador Qualcomm Octa-Core y 8 GB de RAM + 128 GB de almacenamiento.\n\nArranca rápido, no se calienta y la interfaz es fluida incluso con apps pesadas.\nEn resumen:\n\n👉 Si tu coche tiene CarPlay con cable, esta caja lo convierte en un sistema Android completo, sin tocar nada del coche.\nIdeal para quienes quieren entretenimiento total, navegación avanzada y libertad sin cables.\n\n🛒 Dónde comprar el ATOTO CarWave CB6:\n\n👉 Amazon: https://amzn.to/4hCS5Fi\n💸 Código de descuento 6%: ATXYCB61\n\n👉 Tienda oficial ATOTO: https://atotodirect.net/48TU45C\n💸 Código de descuento 6%: ATOESPL06\n\n\n💬 Únete al canal de WhatsApp:\n👉 https://tinyurl.com/LisardYT\n🎧 Escucha mi podcast en Spotify:\n👉 https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n🧰 Accesorios y equipo que uso en mis vídeos:\n🚘 Accesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\n📷 Mi cámara: https://amzn.to/3Hf4IZq\n🎤 Mi micro: https://amzn.to/4msxOUg\n📱 Soporte de móvil: https://amzn.to/4msxOUg\n🚗 Si tienes un Tesla: Chuches con 25% DTO en TLYARD\nCódigo: LISARD → https://tidd.ly/3H4qora\n\n📍 Ven a visitarme: Magatzem del Vermut, Valls (Tarragona)\n\n0:00 Inicio\n0:57 Unboxing\n02:42 Enchufamos\n04:18 Ya en marcha Android\n05:51 le damos WIFI\n07:25 Todas la APPS \n09:30 Abrimos la IA\n11:18 Arrancamos Google MAPS\n13:50 Arrancamos el GPS\n14:22 El TELEFONO\n15:00 Instalar Apps de Google \n15:43 La hora\n15:20 YOUTUBE del 10! \n17:19 Funciona igualmente que conduzcas\n21:20 Carplay de mi Telefono\n26:00 Temperatura\n26:10 Donde lo engañcho\n26:50 Paramos y Arrancamos\n31:30 ¿Actualizamos?\n\n#atoto #carplay #atotocb6 #CB6 #AIBOX #androidauto #lisardbellod #cocheselectricos #gadgets #reviewcoche #androidbox",
-      "publishedAt": "2025-10-30T12:00:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/MYuZbj6R03E/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MYuZbj6R03E",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 3153,
-      "durationMinutes": 33.28333333333333
-    },
-    {
-      "id": "5O-mrAYm7uc",
-      "title": "Charla eléctrica ⚡ Nuevos Tesla, baterías de sodio y los robots Optimus de Elon",
-      "description": "Hoy nos hemos reunido con Luis, justo antes de montar el capó eléctrico del Tesla (que ya puedes ver en el vídeo anterior), para disfrutar de una comida y ponernos al día sobre todo lo que está pasando en el mundo eléctrico ⚡\nUna charla distendida, de esas de otoño, entre amigos y sin prisas, hablando de:\n\n🔋 Los nuevos Tesla y hacia dónde van sus actualizaciones.\n\n🧪 Las futuras baterías de sodio, y cómo podrían cambiarlo todo.\n\n🤖 Los robots Optimus de Elon Musk, y lo que se viene con la automatización.\n\n🚘 Y por qué tanta gente sigue apostando por los híbridos enchufables.\n\nUn rato tranquilo, sin guion, solo conversación real sobre lo que más nos apasiona: vivir la movilidad eléctrica desde dentro.\n\n👉 Suscríbete a mi newsletter: https://news.lisard.es\n👉 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n👉 Calcula el coste real de tu coche: https://calculadora.lisard.es\n\n🛠️ ACCESORIOS RECOMENDADOS:\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\nSoporte de móvil: https://amzn.to/4msxOUg\n\n🚗 Si tienes un Tesla:\nChuches con descuento en TLYARD\nCódigo: LISARD → 25% de descuento\n👉 https://tidd.ly/3H4qora\n\n🎧 Escucha el podcast completo en Spotify:\n👉 https://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n📍 Lugares relacionados:\n\nMagatzem del Vermut: https://maps.app.goo.gl/Rijh7rNPKFtxX9wG9?g_st=ipc\n\n0:00 Inicio\n0:24 La gente compra Hibridos enchufable \n01:50 Multas Emisiones Bajas Emisiones\n04:15 El mejor coche pequeño eléctrico\n07:20 Mejor un robot que un humano\n14:30 La Batería de SODIO\n21:00 Llega la carne. \n23:00 Baterías en casa tiene el KW caro.\n24:20 Los Nuevos TESLA Y Económicos\n30:01 La IA GROK se comerá los botones.  \n33:40 Despedida.",
-      "publishedAt": "2025-10-28T08:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/5O-mrAYm7uc/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5O-mrAYm7uc",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 1736,
-      "durationMinutes": 34.45
-    },
-    {
-      "id": "Rd_P8mBsLgM",
-      "title": "Instalamos el frunk (maletero delantero eléctrico) Hansshow en el Tesla Model 3 Highland",
-      "description": "🎁 Descuento exclusivo del 20 % con el código: LISARD\n🛒 Cómpralo aquí (enlace directo al producto):\n\n👉 https://www.hansshow.com/products/hansshow-model-3-highland-one-touch-control-silent-anti-pinch-electric-front-hood?bg_ref=q5e9hfVebN\nEn este vídeo te enseño cómo instalar el capó eléctrico (frunk automático) del Tesla Model 3 Highland con el kit Hansshow One-Touch Control Silent Anti-Pinch.\n\n📦 Verás todo el proceso completo:\n\nUnboxing detallado del kit Hansshow\nInstalación paso a paso del sistema eléctrico\nPrueba real de funcionamiento del capó automático\nY mi opinión final después de probarlo en el Tesla Model 3 Highland.\n\n👉 Este accesorio convierte el maletero capo delantero (frunk) en automático, silencioso.\n\nPodrás abrir y cerrar el capó eléctrico desde la pantalla central, la app de Tesla o incluso el mando.\nIdeal si buscas más comodidad, estilo premium y tecnología real para tu Tesla.\n\n🎁 Descuento exclusivo del 20 % con el código: LISARD\n🛒 Cómpralo aquí (enlace directo al producto):\n\n👉 https://www.hansshow.com/products/hansshow-model-3-highland-one-touch-control-silent-anti-pinch-electric-front-hood?bg_ref=q5e9hfVebN\n\n🌐 Enlace general a la tienda Hansshow :\n👉 https://www.hansshow.com?bg_ref=q5e9hfVebN\n\n📩 Suscríbete a mi newsletter: https://news.lisard.es\n💬 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n🧮 Calcula el coste real de tu coche eléctrico: https://calculadora.lisard.es\n\n🔗 Accesorios y herramientas que uso\n\nSoporte de móvil: https://amzn.to/4msxOUg\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\n\n🚘 Si tienes un Tesla:\nChuches con 25 % DTO en TLYARD\nCódigo: LISARD → https://tidd.ly/3H4qora\n\n🎙️ Escucha el podcast: https://go.ivoox.com/sq/2786414\n📍 Ven a verme: Magatzem del Vermut – Valls\n\n0:00 Inicio\n01:07 Unboxing\n03:13 No tiene Gafas\n03:20 Empezamos \n04:40 Cambiamos los brazos hidráulicos\n07:30 Añadimos automatización enganche\n11:45 Escondemos y enganchamos el motor\n13:26 empezamos con los cables\n17: 00 De damos luz al sistema.  \n20:00 Enchufamos la Centralita \n20:48 Primer test del Frunk\n22:40 Botón mágico \n23:14 Metemos la mano a ver que pasa\n24:37 Conclusión",
-      "publishedAt": "2025-10-23T07:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rd_P8mBsLgM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Rd_P8mBsLgM",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 2735,
-      "durationMinutes": 25.233333333333334
-    },
-    {
-      "id": "nLXJKG-nnnA",
-      "title": "El viaje eléctrico más FATAL que he hecho ⚡😨",
-      "description": "🚗💥 ¡ME LA JUGUÉ! 1296 km en coche eléctrico y casi no llego a casa.\nLo que le pasó a Jordi en este viaje es de película: salió de Tarragona rumbo a Valladolid para una escapada tranquila… y terminó viviendo una auténtica odisea eléctrica.\nCargadores lentos, otros fuera de servicio, rutas que no llevaban a ningún sitio y hasta un intento de carga en un bar de neones que parecía sacado de una película de los 90 😳\nEntre la ida y la vuelta fueron casi 1.300 km de tensión, risas y aprendizaje, con momentos donde la batería marcaba menos del 5% y la incertidumbre era total.\n\nEn esta charla te contamos todo:\n👉 cómo empezó el viaje,\n👉 qué errores cometió al planificar,\n👉 qué apps NO usó (y debería haber usado),\n👉 y qué haríamos diferente para evitar acabar igual.\n⚠️ Porque viajar con un coche eléctrico sin planificar bien puede ser una experiencia inolvidable… o una pesadilla.\n\n🎬 En este vídeo descubrirás:\nCómo evitar los errores más comunes al viajar con un coche eléctrico.\nQué aplicaciones te ayudan a planificar rutas y evitar quedarte sin batería.\nLa importancia de conocer la red de cargadores y sus potencias reales.\nLa historia real de cómo Jordi se la jugó y casi no llega a casa.\n\n🔔 Suscríbete para más contenido sobre coches eléctricos, viajes reales y experiencias sin filtros:\n👉 https://www.youtube.com/@LisardBellod\n📩 Apúntate a mi newsletter: https://news.lisard.es\n💬 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n⚡ Calcula el coste real de tu coche eléctrico: https://calculadora.lisard.es\n\n🧰 Mis accesorios y equipo:\n\nMi soporte de móvil: https://amzn.to/4nViHs5\nAccesorios para tu coche: https://s.click.aliexpress.com/e/_omA5TVr\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\n\n🚘 Si tienes un Tesla — chuches con 25% de descuento en TLYARD\nCódigo: LISARD → https://tidd.ly/3H4qora\n\n📍 Ven a verme al Magatzem del Vermut:\nhttps://maps.app.goo.gl/Rijh7rNPKFtxX9wG9\n🅿️ Parkings cercanos:\nParking 1 → https://maps.app.goo.gl/NPAoe9yGHpvD9vSDA\nParking 2 → https://maps.app.goo.gl/Xd6DfzCVx6h6n1p67\n⚡ Cargador gratuito: https://maps.app.goo.gl/WdtPw5Vx7xUozGEZ6\n\n0:00 Inicio \n0:40 yo soy más chulo que un 8\n1:15 Salida de Tarragona Destino Valladolid \n4:37 No funciona nada\n7:00 Páramos a comer\n9:40 Llegamos a destino.\n10:00 la Vuelta\n11:00 La lluvia \n13:25 La casa de Neones\n15:20 No lo encuentro \n16:00 No funciona el Endesa \n19:30 Planifica!!\n22:45 ¿Por qué no funcionan?\n28:00 Si es gratis, pues enchufas! \n30:00 Conclusión.\n\n💬 Comenta:\n¿Has vivido alguna experiencia parecida con tu coche eléctrico?\nCuéntala aquí abajo 👇 que seguro aprendemos todos algo nuevo.",
-      "publishedAt": "2025-10-21T07:15:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/nLXJKG-nnnA/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nLXJKG-nnnA",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 8387,
-      "durationMinutes": 31.133333333333333
-    },
-    {
-      "id": "Xn8_q2Vx6uM",
-      "title": "NO PIERDAS NUNCA MÁS LAS LLAVES (ni el coche) 🔑🚗  UGREEN FineTrack Smart",
-      "description": "¿Eres de los que pierden las llaves o no recuerdan dónde han aparcado el coche? 😅\n\nYo también… hasta que descubrí esto.\n\n🔹 UGREEN FindTrack Smart Tag (iPhone – red Buscar de Apple):\nhttps://amzn.to/4hdbPz8\n🔹 UGREEN Smart Tag (Android – Google Find My Device):\nhttps://amzn.to/3JbhrNJ\n🔋 Pilas de recambio (CR2032):\nAmazon → https://amzn.to/4ogcORl\nAliExpress → https://s.click.aliexpress.com/e/_c3YERPHD\n\nNo está patrocinado, pero sinceramente debería estarlo, porque me ha salvado más de una vez.\n\nSe llama UGREEN FindTrack Smart Tag, funciona con la red Buscar de Apple y te permite localizar llaves, coche, mochila o lo que quieras desde tu iPhone.\n\nY lo mejor: vale la mitad que un AirTag, tiene agujero directo para llavero y usa pilas reemplazables 🔋\n\n🔑 DÓNDE LO USO YO\n1️⃣ En las llaves del coche (porque siempre las pierdo).\n2️⃣ En el propio coche, para saber dónde lo he aparcado.\n3️⃣ En la mochila de grabación, por si me la dejo por ahí.\n4️⃣ Y pronto… en las llaves del Magatzem del Vermut 😅\n\n💡 ALGUNOS USOS QUE SE TE PUEDEN OCURRIR\n✔️ Llaves, coche, moto, bici o patinete\n✔️ Maleta de viaje o mochila\n✔️ Collar del perro o la mochila del peque\n✔️ En cámaras, drones o bolsas de equipo\n✔️ En el coche eléctrico, para saber dónde lo has dejado cargando\n✔️ En casa, para encontrar mandos o carteras en segundos\n\n🛒 ENLACES DEL VÍDEO\n🔹 UGREEN FindTrack Smart Tag (iPhone – red Buscar de Apple):\nhttps://amzn.to/4hdbPz8\n🔹 UGREEN Smart Tag (Android – Google Find My Device):\nhttps://amzn.to/3JbhrNJ\n🔋 Pilas de recambio (CR2032):\nAmazon → https://amzn.to/4ogcORl\nAliExpress → https://s.click.aliexpress.com/e/_c3YERPHD\n\n🎥 Mi cámara:\nhttps://amzn.to/3Hf4IZq\n🎙️ Mi micro:\nhttps://amzn.to/4msxOUg\n📱 Soporte de móvil:\nhttps://amzn.to/3xyz2Lq\n🚗 Accesorios para el coche:\nhttps://s.click.aliexpress.com/e/_omA5TVr\n⚡ Si tienes un Tesla\nChuches con 25% de descuento en TLYARD 🧁\nCódigo: LISARD\nhttps://tidd.ly/3H4qora\n\n🧭 OTROS ENLACES\n📩 Newsletter: https://news.lisard.es\n📱 Canal de WhatsApp: https://tinyurl.com/LisardYT\n🧮 Calculadora de ahorro eléctrico: https://calculadora.lisard.es\n📍 Magatzem del Vermut: https://maps.app.goo.gl/Rijh7rNPKFtxX9wG9\n\n⏱️ TIMELINE\n00:00 – Introducción: por qué siempre pierdo las llaves\n00:21 – Airtag de Apple caro! \n01:25 – UGREEN smart finder Unboxing\n02:17 – Precio de 4 unidades\n04:09 – Instalación\n09:00 – 2 años de Bateria \n09:36 – Cambio de pila \n11:00 – Anti inhibidores \n11:51 – Donde Ponerlo \n13:00 – Ideas de instalar el Airtag \n15:54 – Despedida.\n\n#UGREEN #FindMy #NoPierdasLasLlaves #AirTagAlternativa #BuscarDeApple #GadgetsUtiles #LisardBellod #CocheElectrico #Tecnologia #UGREENFindTrack",
-      "publishedAt": "2025-10-16T13:01:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/Xn8_q2Vx6uM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Xn8_q2Vx6uM",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 2127,
-      "durationMinutes": 16.2
-    },
-    {
-      "id": "_9jvC61LO3M",
-      "title": "Esto no lo ha hecho NADIE en YouTube…",
-      "description": "No me lo creo… ¡somos ya más de 4.000 en el canal! ⚡\nNunca imaginé que un hobby como este llegaría tan lejos.\nPor eso quiero agradeceros como se merece:\n\n👉 os invito a todos un buen vermut Montseta en Valls.\n📍 Dónde estoy\n📍 Magatzem del Vermut\nhttps://maps.app.goo.gl/Rijh7rNPKFtxX9wG9?g_st=ipc\n\nSí, sin trampa ni cartón.\n\nVienes, me dices que eres seguidor del canal, y el vermut corre por mi cuenta 😉 Eso sí, ¡no vengáis todos a la vez que no cabemos!\n\n⚡ Si vienes en coche eléctrico… Tienes zona azul gratuita y varios puntos de carga muy cerca:\n\n🔋 Cargador gratuito\nhttps://maps.app.goo.gl/WdtPw5Vx7xUozGEZ6?g_st=ipc\n\n🅿️ Parkings cercanos:\n\n1️⃣ Parking 1 – gratuito para EV\nhttps://maps.app.goo.gl/NPAoe9yGHpvD9vSDA?g_st=ipc\n\n2️⃣ Parking 2 – gratuito para EV\nhttps://maps.app.goo.gl/Xd6DfzCVx6h6n1p67?g_st=ipc\n\n📲 App para aparcar gratis (zona azul con vehículo eléctrico):\niPhone: https://apps.apple.com/es/app/mot-aparcar/id1014424127\nAndroid: https://play.google.com/store/apps/details?id=com.amersamparking&hl=es&pli=1\n\n🍸 Sígueme también en Instagram\nhttps://www.instagram.com/magatzemdelvermut\n\n💬 Y ya que estás...\nSuscríbete a mi newsletter 👉 https://news.lisard.es\nÚnete al canal de WhatsApp 👉 https://tinyurl.com/LisardYT\nHaz tus cálculos eléctricos 👉 https://calculadora.lisard.es\n🔗 Enlaces de referidos\nAccesorios para tu coche 👉 https://s.click.aliexpress.com/e/_omA5TVr\nMi cámara 👉 https://amzn.to/3Hf4IZq\nMi micro 👉 https://amzn.to/4msxOUg\nEl ambientador de mi coche 👉 https://amzn.to/3GTPid7\nSi tienes un Tesla, chuches con 25% DTO en TLYARD\n💥 Código: LISARD\nhttps://tidd.ly/3H4qora",
-      "publishedAt": "2025-10-14T13:01:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/_9jvC61LO3M/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_9jvC61LO3M",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 1766,
-      "durationMinutes": 17.4
-    },
-    {
-      "id": "jbaL_vnNNRE",
-      "title": "De 3 a 1000 kW: hablamos sin filtros sobre los cargadores eléctricos ⚡",
-      "description": "En este vídeo, Jordi y yo nos sentamos a hablar sin tecnicismos sobre todos los tipos de cargadores eléctricos que existen hoy en día, desde el más básico hasta los que cargan un coche en pocos minutos. ⚡\n\nSí, empezamos por el enchufe schuko (o “suko”, como decimos todos 😅) de 3,4 kW, el típico de casa, ese con el que podrías cargar tu coche en toda la noche… o en toda la semana 😆\nDespués subimos un peldaño con los cargadores monofásicos de 7,4 kW, los trifásicos de 11 kW y 22 kW, los cargadores de corriente continua (DC) de 50 kW, 100 kW y 150 kW, y terminamos con los megacargadores de 350 kW, 500 kW y hasta 1000 kW que utilizan marcas como BYD o Tesla en sus camiones y plataformas de alto voltaje.\n\nDurante la charla repasamos:\n\n💡 Qué diferencia hay entre corriente alterna (AC) y corriente continua (DC).\n⚙️ Cuánto tarda realmente en cargar un coche eléctrico en cada tipo de enchufe.\n🚗 Qué cargadores son ideales para casa, empresa o carretera.\n💶 Cuánto cuesta instalar un cargador y cómo aprovechar las ayudas del Plan MOVES.\n😂 Y, por supuesto, un montón de anécdotas, risas y ejemplos reales.\n\n🕒 Timelines (aproximados)\n00:00 – Introducción y risas iniciales\n01:09 – El enchufe “suko” de casa (3,4 kW)\n03:40 – Cargadores de pared (Wallbox, V2C, Policharger, etc.)\n05:00 – 7,4 kW: el estándar monofásico\n07:15 – 11 kW y 22 kW: los trifásicos en calle y semi-rápidos\n10:40 – Carga rápida DC: 50 kW, 100 kW, 150 kW\n12:49 – Ultra-rápida: 350 kW, 500 kW \n13:00 – 1000 Kw/h BYD\n13:50 – Ultra-rápida: Para que? \n15:00 – Conclusiones, risas y cierre\n\n🧭 Enlaces útiles\n🔹 Calcula tu ahorro con un coche eléctrico 👉 https://calculadora.lisard.es\n🔹 Suscríbete a mi newsletter 👉 https://news.lisard.es\n🔹 Únete a mi canal de WhatsApp 👉 https://tinyurl.com/LisardYT\n\n⚙️ Mis equipos y accesorios\n\n📱 Mi soporte de móvil: https://amzn.to/3xyz2Lq\n🎥 Mi cámara: https://amzn.to/3Hf4IZq\n🎙️ Mi micro: https://amzn.to/4msxOUg\n🚗 Accesorios para tu coche: https://s.click.aliexpress.com/e/_omA5TVr\n🚘 Si tienes un Tesla, aprovecha mi descuento del 25 % en TLYARD con el código LISARD 👉 https://tidd.ly/3H4qora\n\n💬 Cuéntame en los comentarios:\n👉 ¿Con qué tipo de cargador cargas tú?\n👉 ¿Te gustaría que hiciéramos una charla solo de carga solar o bidireccional (V2H, V2G)?\nY recuerda:\nSi te gusta este tipo de contenido, suscríbete, comparte y sígueme en mis redes — así seguimos haciendo más vídeos eléctricos con humor ⚡",
-      "publishedAt": "2025-10-09T13:01:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/jbaL_vnNNRE/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jbaL_vnNNRE",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 6612,
-      "durationMinutes": 21.1
-    },
-    {
-      "id": "raN8VBSfQ7Y",
-      "title": "Nadie me avisó de esto al comprar un coche eléctrico ⚠️😳",
-      "description": "Después de 6 meses usando a diario un coche eléctrico, tengo clarísimo que no hay vuelta atrás.\nEste vídeo no va sobre marcas ni sobre datos técnicos. Va sobre experiencia real, sobre cómo me ha cambiado el día a día, la forma de moverme, de gastar… e incluso de pensar.\n\n💥 Si estás dudando si dar el salto al coche eléctrico, este vídeo es para ti. Aquí te cuento TODO: lo que me encanta, lo que no soporto ya de los coches de gasolina, lo que no me esperaba, y lo que realmente importa cuando haces muchos kilómetros con un EV.\n\n🔗 ENLACES IMPORTANTES:\n\n📩 Mi newsletter (te aviso de todo lo que viene):\nhttps://news.lisard.es\n\n📲 Mi canal de WhatsApp (contenido exclusivo, sin spam):\nhttps://tinyurl.com/LisardYT\n\n📊 Calcula si te sale a cuenta un eléctrico con mi calculadora:\nhttps://calculadora.lisard.es\n\n🛠️ LOS ACCESORIOS QUE USO:\n\n🚗 Accesorios para el coche (recomendados):\nhttps://s.click.aliexpress.com/e/_omA5TVr\n\n📷 Mi cámara para grabar YouTube:\nhttps://amzn.to/3Hf4IZq\n\n🎤 Mi micro (sonido claro en todas las tomas):\nhttps://amzn.to/4msxOUg\n\n🌸 El ambientador que uso en el coche:\nhttps://amzn.to/3GTPid7\n\n🚘 SI TIENES UN TESLA:\nTienda de chuches para Tesla con 25% de descuento usando el código LISARD:\nhttps://tidd.ly/3H4qora\n\n🕒 TIMELINES DEL VÍDEO:\n00:00 - Intro: 6 meses con coche eléctrico\n00:42 - ¿Ahorras realmente?\n03:55 - Mantenimientos ⚠️\n04:35 - La Conducción \n06:00 - Multas\n07:37 - No vibra! \n10:00 - No Reparaciones\n10:40 - Los Frenos\n11:35 - Conocimiento Eléctrico! \n14:04 - Reflexión de mi hija. \n15:40 - Invierte alquilando un Eléctrico \n16:23 - La comunidad Eléctrica \n18:30 - ¿Volvería al Térmico?\n20:38 - Odio eterno! \n23:06 - Zona Comunidad el Youtube MEW!! \n23:28 - Conclusión final! \n\n\n📢 ¿QUIERES MÁS CONTENIDO COMO ESTE?\nDale like, comenta qué te ha parecido y suscríbete al canal si aún no lo has hecho.\n\nSubo vídeos sobre movilidad eléctrica, cargadores, viajes reales con coche eléctrico, comparativas, consumo, ayudas públicas… y experiencias sin filtros.\n\nTambién hago shorts y podcast sobre lo que me voy encontrando en este mundillo.\n\n🎧 Escucha el podcast en Spotify aquí (versión solo audio):\n\nhttps://open.spotify.com/show/7qklMSuuZip5tPXmnRot8F\n\n#CocheEléctrico #ExperienciaReal #Ahorro #MovilidadSostenible #ViajarEnEléctrico #KiaEV3 #Tesla #AhorroEnergético #ElectricVehicle #LisardDelVermut #CochesDelFuturo #CambiarAGasolina #CocheElectricoEspaña #ReviewRealEV",
-      "publishedAt": "2025-10-07T14:01:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/raN8VBSfQ7Y/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=raN8VBSfQ7Y",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 6283,
-      "durationMinutes": 24.333333333333332
-    },
-    {
-      "id": "_SeMDcdpsZw",
-      "title": "Un Tesla SIN cargador en casa… ¡y hace MÁS km que tú con diésel!",
-      "description": "🚗⚡ Nuevo episodio de nuestro podcast: “Charlas de Cuñaos Eléctricos” ⚡🚗\n\nEn este capítulo nos sentamos con Adrià, un comercial que usa un Tesla Dual Motor como coche de diario para trabajar. Cada día hace muchos kilómetros para visitar clientes y moverse por carretera… pero hay un detalle que cambia totalmente la experiencia: no tiene cargador en casa.\nAdrià nos cuenta sus aventuras y desventuras para cargar su Tesla en el día a día, desde puntos de carga rápida en carretera, hasta cómo organiza sus rutas de trabajo para no quedarse sin batería. Una charla auténtica, en tono cercano y de “cuñaos”, donde salen las anécdotas reales que muchos no cuentan cuando hablan de coches eléctricos.\n\n👉 Si alguna vez te has preguntado cómo es vivir con un Tesla sin garaje ni enchufe propio, aquí tienes una experiencia en primera persona.\n👉 ¿Se puede ser comercial, hacer cientos de kilómetros al día y depender solo de cargadores públicos?\n👉 ¿Qué trucos, problemas y ventajas ha encontrado Adrià al usar su Tesla como coche de trabajo diario?\n\nNo es un test de prensa ni una review de catálogo. Es la realidad de un usuario que vive cada día con un Tesla sin cargador en casa.\n\n🔗 Enlaces útiles y comunidad:\n📩 Apúntate a mi newsletter: news.lisard.es\n📲 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n🧮 Calcula tu ahorro con un eléctrico: https://calculadora.lisard.es\n🎥 Equipo y accesorios que uso en el canal\n\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\n\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\nEl ambientador de mi coche: https://amzn.to/3GTPid7\n🚘 Si tienes un Tesla – consigue chuches con descuento en TLYARD\n💸 Código: \"LISARD\" → 25% de descuento\n👉 https://tidd.ly/3H4qora\n\n#Tesla #CocheEléctrico #Podcast #TeslaDualMotor #MovilidadEléctrica #CharlaDeCuñaos #TeslaEspaña #TeslaLife #CargarUnTesla",
-      "publishedAt": "2025-10-02T07:30:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/_SeMDcdpsZw/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_SeMDcdpsZw",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 6160,
-      "durationMinutes": 43.71666666666667
     },
     {
       "id": "enMT7xQKpaw",
@@ -1445,32 +1237,6 @@
       "durationMinutes": 5.616666666666667
     },
     {
-      "id": "Bf8yhfFx8mA",
-      "title": "El VIAJE PERFECTO en coche eléctrico: casa rural de ensueño y chuletón vasco 🥩",
-      "description": "Arrancamos con la primera Electro Ruta Gastronómica del canal 🚗⚡\nEn este viaje os demuestro que con un coche eléctrico sí se puede viajar tranquilo, dormir bien y disfrutar de la gastronomía local.\nLa ruta fue así:\n\n✅ Dormir en una casa rural bucólica al lado de un río, con todo el encanto y hospitalidad vasca 🌿\n✅ Comer una txuleta brutal 🥩 en un restaurante auténtico de la zona\n✅ Cargar en 3 puntos clave para moverme sin preocupaciones 🔋\n\nSi queréis repetir esta experiencia, aquí os dejo todos los lugares que visité (¡y si vais, decid que vais de mi parte LISARD, me hará ilusión! 😉):\n\n🥩 Restaurante Zuazkita Erretegia\n📍 Francisco Inchaurraga Kalea, 9, 48520 La Arboleda / Zugaztieta, Bizkaia\n📞 944 04 20 69\nGoogle Maps: https://maps.app.goo.gl/7Hzt87tHuAz4xmin8\n\n🏡 Casa Rural Haraneko Errota (junto al río, lugar único 🌿)\n📞 717 71 85 09\nWeb: https://haranekoerrota.com/\nGoogle Maps: https://maps.app.goo.gl/yp7vMvsczj1KTubG9\n\n⚡ Punto de carga Ayuntamiento Muskiz\nGoogle Maps: https://maps.app.goo.gl/4ffsNsyVferWgcrT7\n\n⚡ Punto de carga supermercados Muskiz\nGoogle Maps: https://maps.app.goo.gl/bdkDXfhjipYqNbPS6\n\n0:00 Inicio\n0:16 La CASA\n01:43 Exterior de la CASA\n02:31 La BBQ\n03:17 Interior\n05:04 La Cascada\n07:45 El Rio! \n11:27 Rte de Txuletas\n13:28 Precio RTE\n14:30 Mi Txuleta en la CASA\n15:11 Cargadores de Muskiz\n\n🔔 Suscríbete a mi newsletter: https://news.lisard.es\n📱 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n🧮 Calcula tu ahorro con coche eléctrico: https://calculadora.lisard.es\n🎧 Escucha este contenido en formato podcast: https://go.ivoox.com/sq/2786414\n\n🔗 ENLACES DE REFERIDOS Y COSAS QUE USO\n\n📱 Soporte de móvil para el coche: https://amzn.to/3DqZQBk\n🚘 Accesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\n📷 Mi cámara: https://amzn.to/3Hf4IZq\n🎤 Mi micro: https://amzn.to/4msxOUg\n🌸 El ambientador de mi coche: https://amzn.to/3GTPid7\n\n🚀 Si tienes un Tesla → 25% DTO en TLYARD con el código: LISARD\nhttps://tidd.ly/3H4qora\n📌 HASHTAGS\n\n#ElectroRuta #CocheEléctrico #ViajarEnEV #Muskiz #Bilbao #Txuleta #ElectroRutasGastronómicas #LisardBellod",
-      "publishedAt": "2025-09-30T11:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bf8yhfFx8mA/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Bf8yhfFx8mA",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 1105,
-      "durationMinutes": 17.7
-    },
-    {
-      "id": "muxpu5yWiZQ",
-      "title": "Plan MOVES 2025 🚗⚡ ¡Novedad! Ya se ha gastado el 70%… ¿Y ahora qué?",
-      "description": "📢 Plan MOVES 2025: Novedades importantes\nYa se ha gastado más del 70% de los fondos y muchos os estáis preguntando qué pasará ahora. En esta charla con Jordi comentamos cómo está la situación y qué podemos esperar de cara a los próximos meses.\n\n👉 No te pierdas este directo donde lo explican al detalle:\nhttps://www.youtube.com/watch?v=5RdCbtx773k\n\n🚗⚡ Hablamos de cómo presentar las ayudas, de los tiempos que manejan y de lo que significa que estemos ya por encima del 70% consumido. Spoiler: el panorama cambia bastante.\n\n🔔 Únete a la comunidad y no te pierdas nada\n\nSpotify: https://podcasters.spotify.com/pod/show/lisardbellod\nNewsletter: news.lisard.es\nCanal de WhatsApp: https://tinyurl.com/LisardYT\nCalcula tu ahorro con un eléctrico: calculadora.lisard.es\nEscúchanos en formato podcast: https://go.ivoox.com/sq/2786414\nTambién en Spotify: https://podcasters.spotify.com/pod/show/lisardbellod\n\n🛠️ Mis imprescindibles:\nAccesorios para el coche: https://s.click.aliexpress.com/e/_omA5TVr\nSoporte magnético para el móvil: https://amzn.to/46rV2mU\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\nEl ambientador de mi coche: https://amzn.to/3GTPid7\n✨ Si tienes un Tesla: Chuches con 25% DTO en TLYARD\nCódigo: LISARD 👉 https://tidd.ly/3H4qora",
-      "publishedAt": "2025-09-27T12:01:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/muxpu5yWiZQ/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=muxpu5yWiZQ",
-      "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
-      "channelName": "Lisard Bellod",
-      "category": "Principal",
-      "views": 2009,
-      "durationMinutes": 12.65
-    },
-    {
       "id": "zBJnf6ZjKeQ",
       "title": "Charla de bar sobre cargar el coche eléctrico: experiencias reales",
       "description": "Hoy nos hemos sentado en la terraza de un bar con Jordi para hablar, sin guion ni tecnicismos, de cómo cargamos nuestros coches eléctricos en el día a día. Es una charla de bar, de esas de terraza con un café delante, donde compartimos experiencias reales sobre los cargadores públicos y privados: lo bueno, lo malo, las esperas, los costes y las anécdotas que todos hemos vivido cuando dependemos de un enchufe.\n\n⚡ En casa: contamos cómo cargamos en nuestro garaje, cuánto pagamos por cada kWh, las tarifas que usamos y qué significa realmente “llenar el depósito” de un eléctrico enchufado a la red o a las placas solares.\n\n⚡ En ruta: hablamos de la importancia de planificar paradas, la diferencia entre los cargadores rápidos y los gratuitos, cómo gestionamos los tiempos con familia o trabajo de por medio, y la realidad de viajar con un eléctrico por España y Europa.\n\n⚡ Vivencias reales: desde quedarnos sin poder cargar por un coche mal aparcado, hasta encontrar cargadores escondidos en polígonos industriales. Todo contado con humor y naturalidad, como si estuvieras en la mesa de al lado.\n\nEsta charla es el complemento perfecto para otros vídeos más técnicos que vendrán, pero aquí lo que prima es la experiencia de usuario, lo que nadie te cuenta en los anuncios: cuánto cuesta cargar, qué hacemos mientras, cómo nos organizamos en el día a día y qué opinamos de los cargadores actuales.\n\n🔗 Suscríbete a mi newsletter: https://news.lisard.es\n🔗 Únete a mi canal de WhatsApp: https://tinyurl.com/LisardYT\n🔗 Calcula tu ahorro con mi calculadora: https://calculadora.lisard.es\n\n👉 Accesorios que utilizo y recomiendo:\n\nSoporte de móvil para el coche: https://amzn.to/46rV2mU\nCable corto iPhone: https://amzn.to/46wgGGu\nCable corto Android: https://amzn.to/46xtfBw\nAccesorios coche: https://s.click.aliexpress.com/e/_omA5TVr\nMi cámara: https://amzn.to/3Hf4IZq\nMi micro: https://amzn.to/4msxOUg\nAmbientador que uso en mi coche: https://amzn.to/3GTPid7\n🚗 Si tienes un Tesla, aprovecha este descuento en TLYARD:\nCódigo LISARD = 25% OFF\nhttps://tidd.ly/3H4qora\nHashtags\n#CocheEléctrico #CargadoresEléctricos #PodcastEV #ExperienciaReal #MovilidadSostenible #CargaRápida #Tesla #KiaEV3 #Wallbox #V2C",
@@ -1480,7 +1246,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4788,
+      "views": 4790,
       "durationMinutes": 33.733333333333334
     },
     {
@@ -1519,7 +1285,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 21784,
+      "views": 21805,
       "durationMinutes": 25.25
     },
     {
@@ -1532,7 +1298,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4349,
+      "views": 4350,
       "durationMinutes": 26.55
     },
     {
@@ -1558,7 +1324,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 10455,
+      "views": 10471,
       "durationMinutes": 10.033333333333333
     },
     {
@@ -1597,7 +1363,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 31532,
+      "views": 31619,
       "durationMinutes": 30.016666666666666
     },
     {
@@ -1636,7 +1402,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2425,
+      "views": 2430,
       "durationMinutes": 25.75
     },
     {
@@ -1649,7 +1415,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3579,
+      "views": 3584,
       "durationMinutes": 22.05
     },
     {
@@ -1675,7 +1441,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8916,
+      "views": 8917,
       "durationMinutes": 23.133333333333333
     },
     {
@@ -1688,7 +1454,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16024,
+      "views": 16029,
       "durationMinutes": 24.033333333333335
     },
     {
@@ -1714,7 +1480,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6148,
+      "views": 6152,
       "durationMinutes": 32.75
     },
     {
@@ -1727,7 +1493,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 22388,
+      "views": 22431,
       "durationMinutes": 19.383333333333333
     },
     {
@@ -1753,7 +1519,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8691,
+      "views": 8699,
       "durationMinutes": 26.816666666666666
     },
     {
@@ -1766,7 +1532,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4856,
+      "views": 4857,
       "durationMinutes": 24.7
     },
     {
@@ -1779,7 +1545,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3967,
+      "views": 3968,
       "durationMinutes": 5.983333333333333
     },
     {
@@ -1792,7 +1558,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4411,
+      "views": 4413,
       "durationMinutes": 16.266666666666666
     },
     {
@@ -1805,7 +1571,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11747,
+      "views": 11749,
       "durationMinutes": 16.616666666666667
     },
     {
@@ -1831,7 +1597,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5511,
+      "views": 5525,
       "durationMinutes": 22.833333333333332
     },
     {
@@ -1844,7 +1610,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9262,
+      "views": 9264,
       "durationMinutes": 17.2
     },
     {
@@ -1857,7 +1623,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 29170,
+      "views": 29181,
       "durationMinutes": 13.716666666666667
     },
     {
@@ -1883,7 +1649,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9338,
+      "views": 9339,
       "durationMinutes": 15.6
     },
     {
@@ -1896,7 +1662,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6370,
+      "views": 6372,
       "durationMinutes": 18.933333333333334
     },
     {
@@ -1909,7 +1675,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3810,
+      "views": 3819,
       "durationMinutes": 12.066666666666666
     },
     {
@@ -1922,7 +1688,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16746,
+      "views": 16759,
       "durationMinutes": 22.05
     },
     {
@@ -1974,7 +1740,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7869,
+      "views": 7870,
       "durationMinutes": 31.5
     },
     {
@@ -2013,7 +1779,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3094,
+      "views": 3097,
       "durationMinutes": 22.533333333333335
     },
     {
@@ -2039,7 +1805,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2931,
+      "views": 2938,
       "durationMinutes": 16.966666666666665
     },
     {
@@ -2091,7 +1857,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5985,
+      "views": 5987,
       "durationMinutes": 15.766666666666667
     },
     {
@@ -2117,7 +1883,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14551,
+      "views": 14556,
       "durationMinutes": 23.116666666666667
     },
     {
@@ -2130,7 +1896,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16326,
+      "views": 16332,
       "durationMinutes": 7.033333333333333
     },
     {
@@ -2156,7 +1922,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19857,
+      "views": 19861,
       "durationMinutes": 18.966666666666665
     },
     {
@@ -2169,7 +1935,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13972,
+      "views": 13973,
       "durationMinutes": 11.333333333333334
     },
     {
@@ -2221,7 +1987,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1399,
+      "views": 1401,
       "durationMinutes": 8.066666666666666
     },
     {
@@ -2234,7 +2000,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 240,
+      "views": 241,
       "durationMinutes": 12.933333333333334
     },
     {
@@ -2299,7 +2065,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1976,
+      "views": 1977,
       "durationMinutes": 12.466666666666667
     },
     {
@@ -2312,7 +2078,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1950,
+      "views": 1957,
       "durationMinutes": 3.6833333333333336
     },
     {
@@ -2403,7 +2169,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 632,
+      "views": 633,
       "durationMinutes": 12.433333333333334
     },
     {
@@ -2481,7 +2247,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 210,
+      "views": 211,
       "durationMinutes": 6.816666666666666
     },
     {
@@ -2507,7 +2273,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 90,
+      "views": 91,
       "durationMinutes": 2.216666666666667
     },
     {
