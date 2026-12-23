@@ -12,6 +12,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 BRAND = ' | Lisard Bellod'
 CATEGORIES = {
+    'canada': ('Viaje a Canadá en familia por Penticton, Okanagan y las Rocosas', 'Nuestro viaje por el oeste de Canadá en nueve episodios de Lisard World. Rutas en autocaravana, el mercado de Penticton, Canmore y carreteras en 4K.'),
     'amazon': ('Accesorios y compras en Amazon', 'Experiencias con accesorios, tecnología y compras en Amazon. Consulta los productos y las valoraciones del archivo de Lisard Bellod.'),
     'bitcoin': ('Bitcoin: experiencias y recursos', 'Experiencias de Lisard Bellod con Bitcoin: compra, custodia, nodos y recursos para entender cómo funciona, recogidos en el archivo del blog.'),
     'calcotades': ('Calçotadas en Valls: restaurantes y experiencias', 'Restaurantes, fotografías y experiencias de calçotadas en Valls y alrededores. Recorre el archivo gastronómico de Lisard Bellod.'),
@@ -60,8 +61,8 @@ def metadata(path, source):
         title = f'Blog de {year}: artículos y experiencias'
         description = f'Todas las entradas de Lisard Bellod publicadas en {year}: historias, proyectos y experiencias conservados con su fecha original. Explora el archivo anual.'
     else:
-        title = 'Blog de coches eléctricos, viajes y tecnología'
-        description = 'Coches eléctricos, consumo real, recarga, viajes y tecnología. Lee las pruebas, guías y experiencias de Lisard Bellod y explora su archivo desde 2006.'
+        title = 'Blog de Lisard Bellod: viajes, tecnología y vida en Valls'
+        description = 'Viajes por Canadá, coches eléctricos, recetas, fotografía, perros y proyectos de Lisard Bellod en Valls. Explora el blog personal y sus historias desde 2006.'
     if page > 1:
         if 'categoria' not in parts and 'ano' not in parts:
             title = 'Archivo del blog: historias y experiencias'
@@ -74,7 +75,7 @@ def metadata(path, source):
             fmt = lambda d: f'{d[2]}/{d[1]}/{d[0]}'
             period = f' Entradas del {fmt(start)} al {fmt(end)}.'
         description = f'{title} de Lisard Bellod.{period} Explora los artículos del archivo.'
-    return title + BRAND, description
+    return (title if title.startswith('Blog de Lisard Bellod:') else title + BRAND), description
 
 
 def sync(path):
