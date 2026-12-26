@@ -1,14 +1,14 @@
 {
   "meta": {
     "generatedBy": "scripts/fetch-youtube.mjs",
-    "lastUpdated": "2026-12-25T11:56:15.198Z",
+    "lastUpdated": "2026-12-26T11:26:24.596Z",
     "regenerationWindowDays": 1
   },
   "metrics": {
-    "totalAudience": 12888,
-    "totalVideos": 200,
+    "totalAudience": 12898,
+    "totalVideos": 201,
     "hoursWatchedThisYear": 72664,
-    "viewsLast365Days": 1690606
+    "viewsLast365Days": 1695230
   },
   "socials": {
     "instagramFollowers": 229,
@@ -21,8 +21,8 @@
       "name": "Lisard Bellod",
       "description": "Pruebas de coches eléctricos, rutas, carga y tecnología en el día a día.",
       "category": "Principal",
-      "subscribers": 7580,
-      "views": 3312548,
+      "subscribers": 7590,
+      "views": 3316844,
       "uploadsPlaylistId": "UUUaJJERaZmu5_lfJPxT4X8A",
       "latestVideos": [
         {
@@ -35,7 +35,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 3804,
+          "views": 4140,
           "durationMinutes": 34.766666666666666
         },
         {
@@ -48,7 +48,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 824,
+          "views": 830,
           "durationMinutes": 11.4
         },
         {
@@ -61,7 +61,7 @@
           "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
           "channelName": "Lisard Bellod",
           "category": "Principal",
-          "views": 331,
+          "views": 335,
           "durationMinutes": 14.75
         }
       ]
@@ -73,9 +73,22 @@
       "description": "Negocios, ideas y lo que voy aprendiendo al poner en marcha mis proyectos.",
       "category": "Emprendimiento",
       "subscribers": 204,
-      "views": 48489,
+      "views": 49731,
       "uploadsPlaylistId": "UUuHu9H9TimiFbUbtoi-EDCg",
       "latestVideos": [
+        {
+          "id": "VTdZN7rm_Ug",
+          "title": "Así es Canmore: un pueblo entre las Rocosas de Canadá",
+          "description": "Mariona y yo paramos en Canmore, Alberta, para recorrer a pie este pueblo de las Montañas Rocosas de Canadá. Primero lo situamos en el mapa, entre Calgary y Banff. Luego dejamos la autocaravana y nos vamos hacia el centro, con las montañas al fondo casi a cada paso.\n\nEn Mary’s Popcorn Shop descubrimos palomitas de arce y pacanas. En Olde Tyme Candy Shoppe nos entretenemos entre las Oreo Firecracker Pop, las gominolas y las galletas rellenas de crema de arce. Seguimos por la 8th Street, pasamos por el Canmore Hotel y nos asomamos a The Fudgery. Para cenar, nos sentamos en la terraza de The Wood y probamos una hamburguesa de bisonte con pan negro y patatas. El paseo acaba curioseando los anuncios de casas en un escaparate.\n\nSi estuvieras de ruta por las Rocosas, ¿harías una parada en Canmore? Cuéntamelo en los comentarios.\n\n00:00 Canmore en el mapa: entre Calgary y Banff\n00:12 Llegada en autocaravana\n02:24 Paseo por el centro y palomitas de arce\n05:12 Olde Tyme Candy Shoppe\n10:54 Tiendas y recuerdos de las Rocosas\n14:14 La 8th Street, el Canmore Hotel y The Fudgery\n18:54 Cena en The Wood: hamburguesa de bisonte\n20:18 Último paseo y escaparate inmobiliario\n\n#Canmore #RocosasCanadienses #Canadá #LisardWorld 📷 Mi cámara es la DJI Osmo Pocket 3. La tienes en Amazon (enlace de afiliado) → https://link.amazon/B08OlX5tQ",
+          "publishedAt": "2026-12-25T15:00:24Z",
+          "thumbnail": "https://i.ytimg.com/vi/VTdZN7rm_Ug/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=VTdZN7rm_Ug",
+          "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
+          "channelName": "Lisard World",
+          "category": "Emprendimiento",
+          "views": 84,
+          "durationMinutes": 22.75
+        },
         {
           "id": "XQUVAMmbu98",
           "title": "Canadá sin prisa: ASMR visual en 4K | Penticton–Kelowna con música country",
@@ -86,7 +99,7 @@
           "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
           "channelName": "Lisard World",
           "category": "Emprendimiento",
-          "views": 23,
+          "views": 27,
           "durationMinutes": 47.016666666666666
         },
         {
@@ -99,21 +112,8 @@
           "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
           "channelName": "Lisard World",
           "category": "Emprendimiento",
-          "views": 85,
+          "views": 90,
           "durationMinutes": 29.466666666666665
-        },
-        {
-          "id": "UOuNP44mdhc",
-          "title": "Rocosas canadienses en autocaravana: qué ver en Canmore camino a Calgary",
-          "description": "Cruzamos las Montañas Rocosas de Canadá en autocaravana y paramos en Canmore, Alberta, antes de llegar a Calgary. Ven con Mariona y conmigo: salimos de Armstrong con un calor tremendo y unas horas después estamos en pantalón corto en las Rocosas… con las chaquetas atrapadas dentro de la caravana.\n\nEn este día 9 de nuestro viaje por Canadá empezamos entre dóbermans y un pumi que parece salido de los Fraguel. Después nos perdemos por el centro de Canmore: probamos palomitas de arce, curioseamos en Olde Tyme Candy Shoppe y vemos cómo preparan el fudge. La cena en The Wood tiene vistas a las montañas y una hamburguesa de bisonte. La última parada del día es Calgary, donde os enseñamos la calle en la que dormimos.\n\n00:00 El dog show de Armstrong\n03:16 El pumi y los perros de exposición\n06:20 Desayuno en el show\n08:15 Carretera hacia las Rocosas canadienses\n08:56 Llegamos a Canmore en pantalón corto\n11:08 Paseo por Canmore y palomitas de arce\n14:01 Dentro de Olde Tyme Candy Shoppe\n19:07 Tiendas y recuerdos de Canmore\n22:20 El Canmore Hotel y The Fudgery\n24:57 Buscamos dónde cenar\n26:25 Cena con vistas en The Wood\n27:45 ¿Qué tal la hamburguesa de bisonte?\n30:10 Último tramo de carretera\n30:31 Llegamos a Calgary\n\nTodos los episodios de nuestro viaje por Canadá: https://www.youtube.com/playlist?list=PLSHk1wAdrZgM\n\n¿Qué te llevarías de Canmore: las palomitas de arce o una caja de fudge? Te leemos en los comentarios.\n\n#RocosasCanadienses #Canmore #ViajeACanadá 📷 Mi cámara es la DJI Osmo Pocket 3. La tienes en Amazon (enlace de afiliado) → https://link.amazon/B08OlX5tQ",
-          "publishedAt": "2026-12-16T19:00:30Z",
-          "thumbnail": "https://i.ytimg.com/vi/UOuNP44mdhc/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=UOuNP44mdhc",
-          "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
-          "channelName": "Lisard World",
-          "category": "Emprendimiento",
-          "views": 64,
-          "durationMinutes": 31.1
         }
       ]
     },
@@ -124,7 +124,7 @@
       "description": "Gent, comerç i vida local. Des de Valls i en català.",
       "category": "Catalan",
       "subscribers": 42,
-      "views": 4008,
+      "views": 4009,
       "uploadsPlaylistId": "UUPX8H24n-SzE4TKFbG3B2-g",
       "latestVideos": [
         {
@@ -171,6 +171,19 @@
   ],
   "videos": [
     {
+      "id": "VTdZN7rm_Ug",
+      "title": "Así es Canmore: un pueblo entre las Rocosas de Canadá",
+      "description": "Mariona y yo paramos en Canmore, Alberta, para recorrer a pie este pueblo de las Montañas Rocosas de Canadá. Primero lo situamos en el mapa, entre Calgary y Banff. Luego dejamos la autocaravana y nos vamos hacia el centro, con las montañas al fondo casi a cada paso.\n\nEn Mary’s Popcorn Shop descubrimos palomitas de arce y pacanas. En Olde Tyme Candy Shoppe nos entretenemos entre las Oreo Firecracker Pop, las gominolas y las galletas rellenas de crema de arce. Seguimos por la 8th Street, pasamos por el Canmore Hotel y nos asomamos a The Fudgery. Para cenar, nos sentamos en la terraza de The Wood y probamos una hamburguesa de bisonte con pan negro y patatas. El paseo acaba curioseando los anuncios de casas en un escaparate.\n\nSi estuvieras de ruta por las Rocosas, ¿harías una parada en Canmore? Cuéntamelo en los comentarios.\n\n00:00 Canmore en el mapa: entre Calgary y Banff\n00:12 Llegada en autocaravana\n02:24 Paseo por el centro y palomitas de arce\n05:12 Olde Tyme Candy Shoppe\n10:54 Tiendas y recuerdos de las Rocosas\n14:14 La 8th Street, el Canmore Hotel y The Fudgery\n18:54 Cena en The Wood: hamburguesa de bisonte\n20:18 Último paseo y escaparate inmobiliario\n\n#Canmore #RocosasCanadienses #Canadá #LisardWorld 📷 Mi cámara es la DJI Osmo Pocket 3. La tienes en Amazon (enlace de afiliado) → https://link.amazon/B08OlX5tQ",
+      "publishedAt": "2026-12-25T15:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/VTdZN7rm_Ug/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VTdZN7rm_Ug",
+      "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
+      "channelName": "Lisard World",
+      "category": "Emprendimiento",
+      "views": 84,
+      "durationMinutes": 22.75
+    },
+    {
       "id": "XQUVAMmbu98",
       "title": "Canadá sin prisa: ASMR visual en 4K | Penticton–Kelowna con música country",
       "description": "47 minutos de conducción relajante por Canadá en 4K, con música country: Penticton, Summerland, Peachland, Kelowna y Vernon, en el valle de Okanagan, British Columbia.\n\nAcompáñanos sin prisa por carreteras junto a los lagos, paseos urbanos y el puente William R. Bennett, con vistas al Okanagan y al lago Kalamalka. Un extra de nuestro día 8 de viaje en autocaravana para disfrutar del paisaje y desconectar.\n\nASMR visual con música country: este vídeo no lleva conversaciones ni el sonido original del coche o de la carretera. Los trayectos se muestran a velocidad normal, con selección de tramos y rótulos de los lugares identificados.\n\nLa ruta de este extra llega a Vernon. Armstrong es nuestro siguiente destino y aparece en el vlog de la Parte 2. Los mapas de las miniaturas son esquemáticos y marcan esa continuación con una línea discontinua.\n\n▶ Vlog del día 8, Parte 2: https://youtu.be/_Cq2Cr7SXyQ\n▶ Primera parte del día 8: https://youtu.be/Sci0x6mfiE0\n▶ Suscríbete a Lisard World: https://www.youtube.com/@lisardworld\n\nCAPÍTULOS\n00:00 Salimos de Penticton\n01:18 Paseo junto al lago Okanagan\n04:49 El S.S. Sicamous\n08:06 Highway 97: carretera junto al lago\n11:05 Summerland\n12:28 Paisajes del valle de Okanagan\n16:06 Peachland y Beach Avenue\n24:38 Rumbo a Kelowna\n25:44 West Kelowna\n28:14 Puente William R. Bennett\n29:28 Entramos en Kelowna\n38:20 Carretera hacia Vernon\n40:12 Lago Kalamalka\n44:39 Llegando a Vernon\n46:24 Vernon: siguiente destino, Armstrong\n\nMÚSICA\nEnglish Country Garden — Aaron Kenny\nCowboy Lullaby — JHS Pedals\nSunrise Over Big Data Country — Dan Bodan\nSailors Lament — Audionautix (Jason Shaw)\n\nSailors Lament, de Audionautix, está sujeta a la licencia Creative Commons Atribución 4.0:\nhttps://creativecommons.org/licenses/by/4.0/\nArtista y fuente: https://audionautix.com/\nMusic by Audionautix.com.\nAdaptación al montaje: fragmentos, repeticiones, ajuste de volumen y fundidos.\n\n#ASMRVisual #Canada4K #RoadTrip 📷 Mi cámara es la DJI Osmo Pocket 3. La tienes en Amazon (enlace de afiliado) → https://link.amazon/B08OlX5tQ",
@@ -180,7 +193,7 @@
       "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
       "channelName": "Lisard World",
       "category": "Emprendimiento",
-      "views": 23,
+      "views": 27,
       "durationMinutes": 47.016666666666666
     },
     {
@@ -193,7 +206,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3804,
+      "views": 4140,
       "durationMinutes": 34.766666666666666
     },
     {
@@ -206,7 +219,7 @@
       "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
       "channelName": "Lisard World",
       "category": "Emprendimiento",
-      "views": 85,
+      "views": 90,
       "durationMinutes": 29.466666666666665
     },
     {
@@ -219,7 +232,7 @@
       "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
       "channelName": "Lisard World",
       "category": "Emprendimiento",
-      "views": 64,
+      "views": 69,
       "durationMinutes": 31.1
     },
     {
@@ -232,7 +245,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 824,
+      "views": 830,
       "durationMinutes": 11.4
     },
     {
@@ -245,7 +258,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 331,
+      "views": 335,
       "durationMinutes": 14.75
     },
     {
@@ -271,7 +284,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7740,
+      "views": 7828,
       "durationMinutes": 12.85
     },
     {
@@ -297,7 +310,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13131,
+      "views": 13292,
       "durationMinutes": 16.016666666666666
     },
     {
@@ -310,7 +323,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1621,
+      "views": 1631,
       "durationMinutes": 14.683333333333334
     },
     {
@@ -323,7 +336,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 39418,
+      "views": 39707,
       "durationMinutes": 16.1
     },
     {
@@ -336,7 +349,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5522,
+      "views": 5537,
       "durationMinutes": 20.883333333333333
     },
     {
@@ -349,7 +362,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9237,
+      "views": 9242,
       "durationMinutes": 17.533333333333335
     },
     {
@@ -362,7 +375,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8167,
+      "views": 8169,
       "durationMinutes": 17.9
     },
     {
@@ -388,7 +401,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16110,
+      "views": 16137,
       "durationMinutes": 20.95
     },
     {
@@ -401,7 +414,7 @@
       "channelId": "UCuHu9H9TimiFbUbtoi-EDCg",
       "channelName": "Lisard World",
       "category": "Emprendimiento",
-      "views": 10960,
+      "views": 10970,
       "durationMinutes": 21.85
     },
     {
@@ -414,7 +427,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6677,
+      "views": 6680,
       "durationMinutes": 21.45
     },
     {
@@ -427,7 +440,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 12999,
+      "views": 13056,
       "durationMinutes": 18.65
     },
     {
@@ -440,7 +453,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 31713,
+      "views": 31799,
       "durationMinutes": 19.383333333333333
     },
     {
@@ -453,7 +466,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 36474,
+      "views": 36575,
       "durationMinutes": 32
     },
     {
@@ -466,7 +479,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 42153,
+      "views": 42290,
       "durationMinutes": 37.1
     },
     {
@@ -479,7 +492,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 33308,
+      "views": 33361,
       "durationMinutes": 39.21666666666667
     },
     {
@@ -505,7 +518,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19726,
+      "views": 19732,
       "durationMinutes": 15.716666666666667
     },
     {
@@ -518,7 +531,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 30302,
+      "views": 30313,
       "durationMinutes": 25.85
     },
     {
@@ -531,7 +544,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6006,
+      "views": 6019,
       "durationMinutes": 5.366666666666666
     },
     {
@@ -544,7 +557,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7819,
+      "views": 7820,
       "durationMinutes": 32.88333333333333
     },
     {
@@ -583,7 +596,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 21766,
+      "views": 21779,
       "durationMinutes": 25.466666666666665
     },
     {
@@ -609,7 +622,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 12848,
+      "views": 12868,
       "durationMinutes": 26.15
     },
     {
@@ -635,7 +648,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 27978,
+      "views": 28002,
       "durationMinutes": 22.583333333333332
     },
     {
@@ -661,7 +674,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7347,
+      "views": 7351,
       "durationMinutes": 21.266666666666666
     },
     {
@@ -674,7 +687,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5097,
+      "views": 5099,
       "durationMinutes": 7.8
     },
     {
@@ -713,7 +726,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3034,
+      "views": 3036,
       "durationMinutes": 7
     },
     {
@@ -726,7 +739,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13450,
+      "views": 13454,
       "durationMinutes": 15.35
     },
     {
@@ -752,7 +765,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6068,
+      "views": 6076,
       "durationMinutes": 5.65
     },
     {
@@ -765,7 +778,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5979,
+      "views": 5983,
       "durationMinutes": 5.983333333333333
     },
     {
@@ -778,7 +791,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4310,
+      "views": 4313,
       "durationMinutes": 6.3
     },
     {
@@ -830,7 +843,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1374,
+      "views": 1375,
       "durationMinutes": 14.35
     },
     {
@@ -843,7 +856,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11464,
+      "views": 11473,
       "durationMinutes": 22.466666666666665
     },
     {
@@ -856,7 +869,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8371,
+      "views": 8382,
       "durationMinutes": 22.066666666666666
     },
     {
@@ -869,7 +882,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14742,
+      "views": 14765,
       "durationMinutes": 23
     },
     {
@@ -882,7 +895,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11613,
+      "views": 11621,
       "durationMinutes": 15.05
     },
     {
@@ -895,7 +908,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8404,
+      "views": 8406,
       "durationMinutes": 35.5
     },
     {
@@ -908,7 +921,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 45793,
+      "views": 45809,
       "durationMinutes": 13.016666666666667
     },
     {
@@ -921,7 +934,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 51841,
+      "views": 51852,
       "durationMinutes": 13.116666666666667
     },
     {
@@ -934,7 +947,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14381,
+      "views": 14409,
       "durationMinutes": 22.516666666666666
     },
     {
@@ -947,7 +960,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3542,
+      "views": 3543,
       "durationMinutes": 11.533333333333333
     },
     {
@@ -973,7 +986,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 39315,
+      "views": 39356,
       "durationMinutes": 22.65
     },
     {
@@ -986,7 +999,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 12077,
+      "views": 12122,
       "durationMinutes": 18.15
     },
     {
@@ -1025,7 +1038,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7617,
+      "views": 7629,
       "durationMinutes": 16.25
     },
     {
@@ -1038,7 +1051,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8070,
+      "views": 8073,
       "durationMinutes": 22.883333333333333
     },
     {
@@ -1064,7 +1077,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 21086,
+      "views": 21111,
       "durationMinutes": 15.616666666666667
     },
     {
@@ -1077,7 +1090,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3032,
+      "views": 3036,
       "durationMinutes": 23.116666666666667
     },
     {
@@ -1103,7 +1116,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 14338,
+      "views": 14347,
       "durationMinutes": 13.766666666666667
     },
     {
@@ -1116,7 +1129,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 20645,
+      "views": 20683,
       "durationMinutes": 28.333333333333332
     },
     {
@@ -1129,7 +1142,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7543,
+      "views": 7547,
       "durationMinutes": 15.7
     },
     {
@@ -1142,7 +1155,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7896,
+      "views": 7902,
       "durationMinutes": 5.583333333333333
     },
     {
@@ -1155,7 +1168,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5597,
+      "views": 5599,
       "durationMinutes": 19
     },
     {
@@ -1168,7 +1181,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4582,
+      "views": 4583,
       "durationMinutes": 18.416666666666668
     },
     {
@@ -1207,7 +1220,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16614,
+      "views": 16632,
       "durationMinutes": 33.88333333333333
     },
     {
@@ -1220,7 +1233,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19415,
+      "views": 19427,
       "durationMinutes": 46.21666666666667
     },
     {
@@ -1246,7 +1259,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 34042,
+      "views": 34055,
       "durationMinutes": 21.233333333333334
     },
     {
@@ -1259,7 +1272,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2813,
+      "views": 2815,
       "durationMinutes": 8.25
     },
     {
@@ -1285,7 +1298,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3895,
+      "views": 3898,
       "durationMinutes": 23.316666666666666
     },
     {
@@ -1298,7 +1311,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 15776,
+      "views": 15841,
       "durationMinutes": 13.033333333333333
     },
     {
@@ -1311,7 +1324,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 27895,
+      "views": 27905,
       "durationMinutes": 26.2
     },
     {
@@ -1324,7 +1337,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9315,
+      "views": 9316,
       "durationMinutes": 24.916666666666668
     },
     {
@@ -1350,7 +1363,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4194,
+      "views": 4197,
       "durationMinutes": 90.75
     },
     {
@@ -1363,7 +1376,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 17297,
+      "views": 17324,
       "durationMinutes": 24.2
     },
     {
@@ -1376,7 +1389,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5426,
+      "views": 5430,
       "durationMinutes": 53.11666666666667
     },
     {
@@ -1389,7 +1402,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8962,
+      "views": 8969,
       "durationMinutes": 50.35
     },
     {
@@ -1402,7 +1415,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6240,
+      "views": 6254,
       "durationMinutes": 37.083333333333336
     },
     {
@@ -1415,7 +1428,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6066,
+      "views": 6074,
       "durationMinutes": 42.666666666666664
     },
     {
@@ -1441,7 +1454,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5523,
+      "views": 5524,
       "durationMinutes": 23.45
     },
     {
@@ -1454,7 +1467,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3225,
+      "views": 3229,
       "durationMinutes": 33.28333333333333
     },
     {
@@ -1467,7 +1480,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1765,
+      "views": 1766,
       "durationMinutes": 34.45
     },
     {
@@ -1493,7 +1506,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8553,
+      "views": 8559,
       "durationMinutes": 31.133333333333333
     },
     {
@@ -1506,7 +1519,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2178,
+      "views": 2181,
       "durationMinutes": 16.2
     },
     {
@@ -1532,7 +1545,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6692,
+      "views": 6696,
       "durationMinutes": 21.1
     },
     {
@@ -1584,7 +1597,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1105,
+      "views": 1106,
       "durationMinutes": 17.7
     },
     {
@@ -1623,7 +1636,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4561,
+      "views": 4562,
       "durationMinutes": 22.216666666666665
     },
     {
@@ -1649,7 +1662,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 22279,
+      "views": 22290,
       "durationMinutes": 25.25
     },
     {
@@ -1688,7 +1701,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 10842,
+      "views": 10853,
       "durationMinutes": 10.033333333333333
     },
     {
@@ -1727,7 +1740,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 32469,
+      "views": 32516,
       "durationMinutes": 30.016666666666666
     },
     {
@@ -1766,7 +1779,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2475,
+      "views": 2480,
       "durationMinutes": 25.75
     },
     {
@@ -1779,7 +1792,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3729,
+      "views": 3744,
       "durationMinutes": 22.05
     },
     {
@@ -1805,7 +1818,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8945,
+      "views": 8947,
       "durationMinutes": 23.133333333333333
     },
     {
@@ -1818,7 +1831,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16102,
+      "views": 16112,
       "durationMinutes": 24.033333333333335
     },
     {
@@ -1831,7 +1844,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 10056,
+      "views": 10058,
       "durationMinutes": 18
     },
     {
@@ -1844,7 +1857,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6178,
+      "views": 6181,
       "durationMinutes": 32.75
     },
     {
@@ -1857,7 +1870,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 23106,
+      "views": 23131,
       "durationMinutes": 19.383333333333333
     },
     {
@@ -1883,7 +1896,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 8756,
+      "views": 8757,
       "durationMinutes": 26.816666666666666
     },
     {
@@ -1896,7 +1909,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4887,
+      "views": 4888,
       "durationMinutes": 24.7
     },
     {
@@ -1909,7 +1922,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3979,
+      "views": 3980,
       "durationMinutes": 5.983333333333333
     },
     {
@@ -1935,7 +1948,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 11781,
+      "views": 11783,
       "durationMinutes": 16.616666666666667
     },
     {
@@ -1961,7 +1974,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 5734,
+      "views": 5738,
       "durationMinutes": 22.833333333333332
     },
     {
@@ -1987,7 +2000,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 29447,
+      "views": 29453,
       "durationMinutes": 13.716666666666667
     },
     {
@@ -2000,7 +2013,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 15085,
+      "views": 15089,
       "durationMinutes": 25.983333333333334
     },
     {
@@ -2013,7 +2026,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 9372,
+      "views": 9374,
       "durationMinutes": 15.6
     },
     {
@@ -2026,7 +2039,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 6413,
+      "views": 6414,
       "durationMinutes": 18.933333333333334
     },
     {
@@ -2052,7 +2065,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16873,
+      "views": 16877,
       "durationMinutes": 22.05
     },
     {
@@ -2078,7 +2091,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3082,
+      "views": 3083,
       "durationMinutes": 5.95
     },
     {
@@ -2091,7 +2104,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 4172,
+      "views": 4175,
       "durationMinutes": 19.966666666666665
     },
     {
@@ -2104,7 +2117,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 7886,
+      "views": 7888,
       "durationMinutes": 31.5
     },
     {
@@ -2169,7 +2182,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 3059,
+      "views": 3064,
       "durationMinutes": 16.966666666666665
     },
     {
@@ -2260,7 +2273,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 16387,
+      "views": 16388,
       "durationMinutes": 7.033333333333333
     },
     {
@@ -2273,7 +2286,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 34819,
+      "views": 34821,
       "durationMinutes": 27.633333333333333
     },
     {
@@ -2286,7 +2299,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 19893,
+      "views": 19895,
       "durationMinutes": 18.966666666666665
     },
     {
@@ -2299,7 +2312,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 13991,
+      "views": 13994,
       "durationMinutes": 11.333333333333334
     },
     {
@@ -2351,7 +2364,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 1425,
+      "views": 1426,
       "durationMinutes": 8.066666666666666
     },
     {
@@ -2364,7 +2377,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 244,
+      "views": 248,
       "durationMinutes": 12.933333333333334
     },
     {
@@ -2429,7 +2442,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2021,
+      "views": 2022,
       "durationMinutes": 12.466666666666667
     },
     {
@@ -2442,7 +2455,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 2005,
+      "views": 2008,
       "durationMinutes": 3.6833333333333336
     },
     {
@@ -2741,7 +2754,7 @@
       "channelId": "UCUaJJERaZmu5_lfJPxT4X8A",
       "channelName": "Lisard Bellod",
       "category": "Principal",
-      "views": 201,
+      "views": 202,
       "durationMinutes": 0.6333333333333333
     },
     {
