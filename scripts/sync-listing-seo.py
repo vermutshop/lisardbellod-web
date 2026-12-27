@@ -12,7 +12,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 BRAND = ' | Lisard Bellod'
 CATEGORIES = {
-    'canada': ('Viaje a Canadá en familia por Penticton, Okanagan y las Rocosas', 'Nuestro viaje por el oeste de Canadá en nueve episodios de Lisard World. Rutas en autocaravana, el mercado de Penticton, Canmore y carreteras en 4K.'),
+    'canada': ('Viaje a Canadá en familia por Penticton, Okanagan y las Rocosas', 'Viaje por el oeste de Canadá en familia: itinerario de Lisard World, rutas en autocaravana, qué comer, Penticton, Canmore y Calgary Stampede.'),
     'amazon': ('Accesorios y compras en Amazon', 'Experiencias con accesorios, tecnología y compras en Amazon. Consulta los productos y las valoraciones del archivo de Lisard Bellod.'),
     'bitcoin': ('Bitcoin: experiencias y recursos', 'Experiencias de Lisard Bellod con Bitcoin: compra, custodia, nodos y recursos para entender cómo funciona, recogidos en el archivo del blog.'),
     'calcotades': ('Calçotadas en Valls: restaurantes y experiencias', 'Restaurantes, fotografías y experiencias de calçotadas en Valls y alrededores. Recorre el archivo gastronómico de Lisard Bellod.'),
